@@ -1,0 +1,189 @@
+{
+ "duration": 44.474208,
+ "frames30": 1334,
+ "source": "silence-align (cost 0.75)",
+ "segments": [
+  [
+   0.0,
+   0.345333
+  ],
+  [
+   0.493792,
+   1.783208
+  ],
+  [
+   2.317125,
+   5.796792
+  ],
+  [
+   6.267833,
+   6.784542
+  ],
+  [
+   7.488333,
+   8.3215
+  ],
+  [
+   8.489583,
+   12.176458
+  ],
+  [
+   12.734833,
+   14.838292
+  ],
+  [
+   15.282708,
+   16.36825
+  ],
+  [
+   16.700083,
+   19.854208
+  ],
+  [
+   20.436833,
+   21.227667
+  ],
+  [
+   21.689833,
+   23.287417
+  ],
+  [
+   23.582167,
+   25.709708
+  ],
+  [
+   26.307125,
+   28.219042
+  ],
+  [
+   28.729542,
+   32.38025
+  ],
+  [
+   33.005583,
+   36.324125
+  ],
+  [
+   36.820167,
+   37.578042
+  ],
+  [
+   37.902375,
+   39.518125
+  ],
+  [
+   40.11425,
+   41.728125
+  ],
+  [
+   41.948833,
+   42.554917
+  ],
+  [
+   43.040542,
+   44.34975
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Halo,",
+   "s": 0.0,
+   "e": 0.345
+  },
+  {
+   "text": "selamat datang di cerita kali ini.",
+   "s": 0.494,
+   "e": 1.783
+  },
+  {
+   "text": "Pernah dengar kapal hantu yang berlayar ratusan tahun tapi tidak pernah bisa berlabuh?",
+   "s": 2.317,
+   "e": 5.797
+  },
+  {
+   "text": "Ini kisahnya.",
+   "s": 6.268,
+   "e": 6.785
+  },
+  {
+   "text": "Abad ke-17,",
+   "s": 7.488,
+   "e": 8.322
+  },
+  {
+   "text": "Kapten Vanderdecken membawa kapalnya pulang ke Amsterdam melewati Tanjung Harapan.",
+   "s": 8.49,
+   "e": 12.176
+  },
+  {
+   "text": "Badai besar datang, awaknya minta putar balik.",
+   "s": 12.735,
+   "e": 14.838
+  },
+  {
+   "text": "Tapi sang kapten bersumpah,",
+   "s": 15.283,
+   "e": 16.368
+  },
+  {
+   "text": "dia akan melewati tanjung itu meski harus berlayar sampai hari kiamat.",
+   "s": 16.7,
+   "e": 19.854
+  },
+  {
+   "text": "Sumpah itu didengar.",
+   "s": 20.437,
+   "e": 21.228
+  },
+  {
+   "text": "Sejak hari itu kapalnya terkutuk,",
+   "s": 21.69,
+   "e": 23.287
+  },
+  {
+   "text": "berlayar selamanya tanpa pernah bisa berlabuh.",
+   "s": 23.582,
+   "e": 25.71
+  },
+  {
+   "text": "Pelaut yang melihatnya percaya itu pertanda buruk.",
+   "s": 26.307,
+   "e": 28.219
+  },
+  {
+   "text": "Katanya, awaknya kadang mencoba mengirim surat untuk orang-orang yang sudah lama meninggal.",
+   "s": 28.73,
+   "e": 32.38
+  },
+  {
+   "text": "Ilmuwan bilang itu cuma fatamorgana, pantulan cahaya di atas laut.",
+   "s": 33.006,
+   "e": 36.324
+  },
+  {
+   "text": "Tapi sampai hari ini,",
+   "s": 36.82,
+   "e": 37.578
+  },
+  {
+   "text": "pelaut tetap merinding mendengar namanya.",
+   "s": 37.902,
+   "e": 39.518
+  },
+  {
+   "text": "Kalau kalian tahu cerita kapal hantu lain,",
+   "s": 40.114,
+   "e": 41.728
+  },
+  {
+   "text": "tulis di komentar.",
+   "s": 41.949,
+   "e": 42.555
+  },
+  {
+   "text": "Sampai jumpa di cerita berikutnya!",
+   "s": 43.041,
+   "e": 44.35
+  }
+ ]
+}

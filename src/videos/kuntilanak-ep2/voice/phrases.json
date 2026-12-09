@@ -1,0 +1,243 @@
+{
+ "duration": 45.474208,
+ "frames30": 1364,
+ "source": "silence-align (cost 0.96)",
+ "segments": [
+  [
+   0.0,
+   0.3345
+  ],
+  [
+   0.507208,
+   1.975167
+  ],
+  [
+   2.569125,
+   5.01775
+  ],
+  [
+   5.373292,
+   6.947708
+  ],
+  [
+   7.718625,
+   8.476
+  ],
+  [
+   8.606708,
+   10.876667
+  ],
+  [
+   11.455417,
+   13.421333
+  ],
+  [
+   13.7745,
+   16.405792
+  ],
+  [
+   16.955792,
+   18.004833
+  ],
+  [
+   18.489292,
+   20.218458
+  ],
+  [
+   20.5075,
+   22.429458
+  ],
+  [
+   22.923208,
+   23.451417
+  ],
+  [
+   23.639625,
+   25.1405
+  ],
+  [
+   25.499333,
+   26.660167
+  ],
+  [
+   27.068333,
+   28.771667
+  ],
+  [
+   29.09475,
+   29.999583
+  ],
+  [
+   30.374875,
+   31.682167
+  ],
+  [
+   31.983042,
+   33.328542
+  ],
+  [
+   33.785375,
+   34.520125
+  ],
+  [
+   34.681833,
+   35.57325
+  ],
+  [
+   36.194333,
+   36.790375
+  ],
+  [
+   36.925792,
+   38.721208
+  ],
+  [
+   38.985042,
+   39.866667
+  ],
+  [
+   40.411167,
+   41.801875
+  ],
+  [
+   41.934333,
+   43.454042
+  ],
+  [
+   44.0095,
+   45.474208
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Halo,",
+   "s": 0.0,
+   "e": 0.335
+  },
+  {
+   "text": "selamat datang di cerita kali ini.",
+   "s": 0.507,
+   "e": 1.975
+  },
+  {
+   "text": "Senter Pak Darman masih menyala di bawah beringin itu,",
+   "s": 2.569,
+   "e": 5.018
+  },
+  {
+   "text": "padahal baterainya sudah habis seminggu.",
+   "s": 5.373,
+   "e": 6.948
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 7.719,
+   "e": 8.476
+  },
+  {
+   "text": "Budi, anak Pak Darman, nekat ke ujung desa.",
+   "s": 8.607,
+   "e": 10.877
+  },
+  {
+   "text": "Senter ayahnya tergeletak di akar beringin,",
+   "s": 11.455,
+   "e": 13.421
+  },
+  {
+   "text": "lampunya menyala terang, padahal seminggu lalu sudah mati.",
+   "s": 13.774,
+   "e": 16.406
+  },
+  {
+   "text": "Budi mengambil senter itu.",
+   "s": 16.956,
+   "e": 18.005
+  },
+  {
+   "text": "Tiba-tiba, lampunya berputar sendiri,",
+   "s": 18.489,
+   "e": 20.218
+  },
+  {
+   "text": "menyorot ke atas, ke dahan paling tinggi.",
+   "s": 20.508,
+   "e": 22.429
+  },
+  {
+   "text": "Di sana,",
+   "s": 22.923,
+   "e": 23.451
+  },
+  {
+   "text": "sosok berbaju putih itu duduk.",
+   "s": 23.64,
+   "e": 25.14
+  },
+  {
+   "text": "Rambutnya menutupi wajah.",
+   "s": 25.499,
+   "e": 26.66
+  },
+  {
+   "text": "Dia tertawa pelan,",
+   "s": 27.068,
+   "e": 28.772
+  },
+  {
+   "text": "lalu memanggil, \"Budi...\"",
+   "s": 29.095,
+   "e": 30.0
+  },
+  {
+   "text": "Budi lari sekencang-kencangnya,",
+   "s": 30.375,
+   "e": 31.682
+  },
+  {
+   "text": "senter di tangannya mati mendadak.",
+   "s": 31.983,
+   "e": 33.329
+  },
+  {
+   "text": "Tapi di belakangnya,",
+   "s": 33.785,
+   "e": 34.52
+  },
+  {
+   "text": "tawa itu makin dekat.",
+   "s": 34.682,
+   "e": 35.573
+  },
+  {
+   "text": "Sampai sekarang,",
+   "s": 36.194,
+   "e": 36.79
+  },
+  {
+   "text": "senter itu masih menyala di bawah beringin,",
+   "s": 36.926,
+   "e": 38.721
+  },
+  {
+   "text": "di sebelah sandal Budi.",
+   "s": 38.985,
+   "e": 39.867
+  },
+  {
+   "text": "Kalau kau lewat sana tengah malam,",
+   "s": 40.411,
+   "e": 41.802
+  },
+  {
+   "text": "jangan ambil barang yang tertinggal.",
+   "s": 41.934,
+   "e": 43.454
+  },
+  {
+   "text": "Sampai jumpa di cerita berikutnya!",
+   "s": 44.01,
+   "e": 45.474
+  }
+ ]
+}

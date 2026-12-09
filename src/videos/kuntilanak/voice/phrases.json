@@ -1,0 +1,216 @@
+{
+ "duration": 43.359917,
+ "frames30": 1301,
+ "source": "silence-align (cost 0.41)",
+ "segments": [
+  [
+   0.0,
+   1.795167
+  ],
+  [
+   2.217542,
+   5.183833
+  ],
+  [
+   5.830125,
+   7.922583
+  ],
+  [
+   8.305167,
+   9.946417
+  ],
+  [
+   10.233417,
+   11.499917
+  ],
+  [
+   11.676083,
+   12.341625
+  ],
+  [
+   12.94475,
+   14.325792
+  ],
+  [
+   14.621,
+   15.281375
+  ],
+  [
+   15.7545,
+   17.844833
+  ],
+  [
+   18.267708,
+   19.527583
+  ],
+  [
+   20.057708,
+   21.954875
+  ],
+  [
+   22.378333,
+   23.83075
+  ],
+  [
+   24.207167,
+   26.211542
+  ],
+  [
+   26.734042,
+   28.084375
+  ],
+  [
+   28.478042,
+   29.371958
+  ],
+  [
+   29.641667,
+   30.573333
+  ],
+  [
+   31.0225,
+   31.893458
+  ],
+  [
+   32.436792,
+   33.561292
+  ],
+  [
+   33.804292,
+   35.573958
+  ],
+  [
+   35.9535,
+   36.855667
+  ],
+  [
+   37.2955,
+   38.077833
+  ],
+  [
+   38.348,
+   41.614458
+  ],
+  [
+   42.067333,
+   43.359917
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Halo, selamat datang di cerita kali ini.",
+   "s": 0.0,
+   "e": 1.795
+  },
+  {
+   "text": "Jangan pernah lewat pohon beringin tua itu sendirian setelah tengah malam.",
+   "s": 2.218,
+   "e": 5.184
+  },
+  {
+   "text": "Di ujung desa, berdiri pohon beringin raksasa.",
+   "s": 5.83,
+   "e": 7.923
+  },
+  {
+   "text": "Akar-akarnya menjuntai seperti tirai,",
+   "s": 8.305,
+   "e": 9.946
+  },
+  {
+   "text": "dan di bawahnya, kata orang tua,",
+   "s": 10.233,
+   "e": 11.5
+  },
+  {
+   "text": "ada yang menunggu.",
+   "s": 11.676,
+   "e": 12.342
+  },
+  {
+   "text": "Malam itu, Pak Darman sedang ronda.",
+   "s": 12.945,
+   "e": 14.326
+  },
+  {
+   "text": "Langkahnya berhenti.",
+   "s": 14.621,
+   "e": 15.281
+  },
+  {
+   "text": "Dari balik akar beringin, terdengar tawa perempuan.",
+   "s": 15.755,
+   "e": 17.845
+  },
+  {
+   "text": "Pelan, lalu makin dekat.",
+   "s": 18.268,
+   "e": 19.528
+  },
+  {
+   "text": "Di antara dahan, muncul sosok berbaju putih.",
+   "s": 20.058,
+   "e": 21.955
+  },
+  {
+   "text": "Rambutnya panjang menutupi wajah.",
+   "s": 22.378,
+   "e": 23.831
+  },
+  {
+   "text": "Dia melayang, kakinya tidak menyentuh tanah.",
+   "s": 24.207,
+   "e": 26.212
+  },
+  {
+   "text": "Pak Darman lari sekencang-kencangnya.",
+   "s": 26.734,
+   "e": 28.084
+  },
+  {
+   "text": "Tapi di tikungan jalan,",
+   "s": 28.478,
+   "e": 29.372
+  },
+  {
+   "text": "tawa itu terdengar lagi,",
+   "s": 29.642,
+   "e": 30.573
+  },
+  {
+   "text": "tepat di belakang telinganya.",
+   "s": 31.023,
+   "e": 31.893
+  },
+  {
+   "text": "Ketika warga datang mencari,",
+   "s": 32.437,
+   "e": 33.561
+  },
+  {
+   "text": "senter Pak Darman tergeletak di bawah beringin.",
+   "s": 33.804,
+   "e": 35.574
+  },
+  {
+   "text": "Pak Darmannya tidak ada.",
+   "s": 35.953,
+   "e": 36.856
+  },
+  {
+   "text": "Dan sejak malam itu,",
+   "s": 37.295,
+   "e": 38.078
+  },
+  {
+   "text": "kalau kau lewat sana tengah malam, jangan menoleh kalau ada yang memanggil namamu.",
+   "s": 38.348,
+   "e": 41.614
+  },
+  {
+   "text": "Sampai jumpa di cerita berikutnya!",
+   "s": 42.067,
+   "e": 43.36
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+# Render farm kartun — REMOTION / animator-kit (Dutchman v2 dan seterusnya)
+#
+# Cara pakai: tab Actions > "Render kartun (Remotion)" > Run workflow > isi input > Run.
+# Frame dibagi ke N job paralel (matrix); tiap job render 1 chunk MP4 (50-70 frame)
+# pakai Remotion CLI + Chromium Playwright + --gl=swangle, lalu upload chunk-nya
+# sebagai artifact. Job combine menggabungkan semua chunk, mux VO + loudnorm
+# (two-pass, target -14 LUFS) dengan STATIC ffmpeg — TANPA apt install ffmpeg.
+#
+# Aturan yang diwarisi dari render lokal (PRODUKSI-DUTCHMAN-V2.md):
+# - SELALU --concurrency=1 (concurrency 2 merusak frame jadi mosaik, terbukti).
+# - Browser HARUS Chromium full (Playwright), BUKAN headless-shell Remotion
+#   (headless-shell tidak bisa membuat konteks WebGL di VM CPU-only — sama
+#   seperti di runner GitHub yang juga CPU-only, tanpa GPU).
+# - --gl=swangle (software GL) di semua render.
+#
+# Pelajaran dari run #5 (Dutchman v1, 2026-12-08): job combine CANCELLED setelah
+# 30m15s karena install ffmpeg via apt mirror yang lambat. Workflow ini TIDAK
+# PERNAH memanggil apt untuk ffmpeg — combine memakai static binary dari
+# johnvansickle.com (download ~80 MB, hitungan detik).
+#
+# Tes kecil dulu sebelum render penuh (WAJIB):
+#   composition=Dutchman, total_frames=1350, chunks=1,
+#   first_frame=0, last_frame=49, label=test50, with_audio=false
+#   -> 1 job render ~50 frame, combine menghasilkan video-only 1,67 detik.
+#   Download artifact final-test50, tonton: kapal + bulan + caption harus benar,
+#   tanpa mosaik/seam/frame hitam. Kalau lolos -> render penuh.
+name: Render kartun (Remotion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: 'ID komposisi Remotion (lihat src/Root.tsx)'
+        required: false
+        default: 'Dutchman'
+      total_frames:
+        description: 'Jumlah total frame video (frame 0 .. total-1)'
+        required: true
+        default: '1350'
+        type: number
+      chunks:
+        description: 'Jumlah job paralel (maks 20 jalan bareng di akun gratis)'
+        required: true
+        default: '20'
+        type: number
+      first_frame:
+        description: 'Frame pertama yang di-render'
+        required: false
+        default: '0'
+        type: number
+      last_frame:
+        description: 'Frame terakhir yang di-render (-1 = total-1)'
+        required: false
+        default: '-1'
+        type: number
+      label:
+        description: 'Label run ini (dipakai di nama artifact)'
+        required: false
+        default: 'dutchman-v2'
+      with_audio:
+        description: 'Mux VO + loudnorm di job combine (voice.mp3 harus ada di repo)'
+        required: false
+        default: true
+        type: boolean
+      voice_file:
+        description: 'Path VO di repo (relatif terhadap root repo)'
+        required: false
+        default: 'src/videos/dutchman/voice/voice.mp3'
+
+permissions:
+  contents: read
+
+# Jangan ada 2 run dengan label sama yang jalan barengan (nama artifact bentrok).
+concurrency:
+  group: render-remotion-${{ inputs.label }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Hitung pembagian frame
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+      chunk_count: ${{ steps.calc.outputs.chunk_count }}
+      first: ${{ steps.calc.outputs.first }}
+      last: ${{ steps.calc.outputs.last }}
+    steps:
+      - id: calc
+        run: |
+          python3 - <<'EOF'
+          import json, math, os
+          total = int("${{ inputs.total_frames }}")
+          first = int("${{ inputs.first_frame }}")
+          last = int("${{ inputs.last_frame }}")
+          if last < 0:
+              last = total - 1
+          chunks = max(1, int("${{ inputs.chunks }}"))
+          assert 0 <= first <= last < total, f"range tidak valid: {first}-{last} dari {total}"
+          n = last - first + 1
+          size = math.ceil(n / chunks)
+          inc = []
+          for i in range(chunks):
+              s = first + i * size
+              if s > last:
+                  break
+              e = min(s + size - 1, last)
+              inc.append({"chunk": i, "start": s, "end": e})
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps({"include": inc}) + "\n")
+              f.write("chunk_count=%d\n" % len(inc))
+              f.write("first=%d\n" % first)
+              f.write("last=%d\n" % last)
+          print(f"{len(inc)} chunk, ukuran {size}, frame {first}-{last} ({n} frame)")
+          EOF
+
+  render:
+    name: Render chunk ${{ matrix.chunk }} (f${{ matrix.start }}-f${{ matrix.end }})
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    env:
+      NODE_OPTIONS: --max-old-space-size=4096
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+      - name: Install dependencies (npm ci)
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium Playwright (full build, bukan headless-shell)
+        run: |
+          npx -y playwright@latest install chromium
+          CHROME=$(find "$HOME/.cache/ms-playwright" -name chrome -path "*chrome-linux*/chrome" | head -n 1)
+          test -n "$CHROME" || { echo "chromium tidak ketemu"; exit 1; }
+          echo "CHROME=$CHROME" >> "$GITHUB_ENV"
+          echo "Chromium: $CHROME"
+          # Smoke test: Chromium harus bisa jalan. Kalau gagal (kurang lib sistem),
+          # baru install dependencies sistem via apt (fallback, bukan jalur utama).
+          if ! "$CHROME" --headless=new --disable-gpu --no-sandbox --dump-dom about:blank >/dev/null 2>&1; then
+            echo "Smoke test gagal — install deps sistem via apt (fallback)"
+            sudo apt-get update -qq
+            npx -y playwright@latest install --with-deps chromium
+            CHROME=$(find "$HOME/.cache/ms-playwright" -name chrome -path "*chrome-linux*/chrome" | head -n 1)
+            echo "CHROME=$CHROME" >> "$GITHUB_ENV"
+            "$CHROME" --headless=new --disable-gpu --no-sandbox --dump-dom about:blank >/dev/null 2>&1
+          fi
+          echo "Chromium OK"
+      - name: Render frame ${{ matrix.start }}-${{ matrix.end }}
+        run: |
+          CHUNK_PADDED=$(printf "%02d" ${{ matrix.chunk }})
+          npx remotion render src/index.ts ${{ inputs.composition }} "chunk-${CHUNK_PADDED}.mp4" \
+            --frames=${{ matrix.start }}-${{ matrix.end }} \
+            --concurrency=1 \
+            --browser-executable="$CHROME" \
+            --gl=swangle
+          ls -la chunk-*.mp4
+      - name: Verifikasi chunk
+        run: |
+          CHUNK_PADDED=$(printf "%02d" ${{ matrix.chunk }})
+          F="chunk-${CHUNK_PADDED}.mp4"
+          test -s "$F" || { echo "chunk kosong/hilang: $F"; exit 1; }
+          if command -v ffprobe >/dev/null 2>&1; then
+            D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
+            echo "durasi chunk: ${D}s (harapan $(( ${{ matrix.end }} - ${{ matrix.start }} + 1 )) frame / 30fps)"
+          else
+            echo "ffprobe tidak ada di runner ini — lewati cek durasi (ukuran file: $(stat -c%s "$F") byte)"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ inputs.label }}-${{ matrix.chunk }}
+          path: chunk-*.mp4
+          retention-days: 7
+          if-no-files-found: error
+
+  combine:
+    name: Gabung + mux VO + loudnorm
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-${{ inputs.label }}-*
+          path: chunks
+          merge-multiple: true
+      - name: Static ffmpeg (TANPA apt — pelajaran run #5)
+        run: |
+          curl -sL --retry 3 --retry-delay 5 -o /tmp/ffmpeg.tar.xz https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+          mkdir -p /tmp/ff && tar -xJf /tmp/ffmpeg.tar.xz -C /tmp/ff
+          FF=$(find /tmp/ff -name ffmpeg -type f | head -n 1)
+          FP=$(find /tmp/ff -name ffprobe -type f | head -n 1)
+          test -x "$FF" && test -x "$FP" || { echo "static ffmpeg tidak ketemu"; exit 1; }
+          echo "FF=$FF" >> "$GITHUB_ENV"
+          echo "FP=$FP" >> "$GITHUB_ENV"
+          "$FF" -version | head -n 2
+          "$FF" -hide_banner -filters 2>/dev/null | grep -q loudnorm && echo "filter loudnorm: OK" || { echo "loudnorm tidak ada di build ini"; exit 1; }
+      - name: Cek kelengkapan chunk + gabung (re-encode)
+        run: |
+          EXPECTED=${{ needs.prepare.outputs.chunk_count }}
+          ACTUAL=$(ls chunks/chunk-*.mp4 | wc -l)
+          echo "chunk diharapkan=$EXPECTED ada=$ACTUAL"
+          test "$ACTUAL" -eq "$EXPECTED"
+          ls chunks/chunk-*.mp4 | sort | while read -r f; do echo "file '$(realpath "$f")'"; done > concat.txt
+          cat concat.txt
+          "$FF" -v error -y -f concat -safe 0 -i concat.txt \
+            -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 -an video.mp4
+          EXPECTED_DUR=$(python3 -c "print((${{
+            needs.prepare.outputs.last }} - ${{ needs.prepare.outputs.first }} + 1) / 30)")
+          ACTUAL_DUR=$("$FP" -v error -show_entries format=duration -of csv=p=0 video.mp4)
+          echo "durasi video: ${ACTUAL_DUR}s (harapan ${EXPECTED_DUR}s)"
+          python3 -c "import sys; sys.exit(0 if abs(float('$ACTUAL_DUR') - float('$EXPECTED_DUR')) <= 0.15 else 1)"
+          "$FP" -v error -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 video.mp4
+      - name: Mux VO + loudnorm two-pass (target -14 LUFS, TP -1.5)
+        run: |
+          VOICE="${{ inputs.voice_file }}"
+          if [ "${{ inputs.with_audio }}" != "true" ] || [ ! -f "$VOICE" ]; then
+            echo "Audio dilewati (with_audio=${{ inputs.with_audio }}, voice ada: $(test -f "$VOICE" && echo ya || echo tidak)) — final = video-only"
+            cp video.mp4 final.mp4
+            exit 0
+          fi
+          echo "VO: $VOICE"
+          # Pass 1: ukur loudness VO
+          "$FF" -v info -i "$VOICE" -vn -af "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json" -f null - 2> loudnorm1.log || true
+          python3 - <<'EOF'
+          import json, re, sys
+          log = open('loudnorm1.log').read()
+          m = re.search(r'\{[^{}]*"input_i"[^{}]*\}', log, re.S)
+          vals = {}
+          if m:
+              try:
+                  d = json.loads(m.group(0))
+                  for k in ("input_i", "input_tp", "input_lra", "input_thresh", "target_offset"):
+                      vals[k] = d.get(k, "")
+              except Exception as e:
+                  print(f"parse JSON loudnorm gagal: {e}")
+          with open('measured.env', 'w') as f:
+              for k, v in vals.items():
+                  f.write(f"{k}={v}\n")
+          print("measured:", vals if vals else "KOSONG -> fallback single-pass")
+          EOF
+          set -a; . ./measured.env 2>/dev/null; set +a
+          if [ -n "${input_i:-}" ]; then
+            echo "Two-pass loudnorm dengan measured values"
+            "$FF" -v error -y -i video.mp4 -i "$VOICE" -filter_complex \
+              "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=$input_i:measured_TP=$input_tp:measured_LRA=$input_lra:measured_thresh=$input_thresh:offset=$target_offset:linear=true[aout]" \
+              -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 192k -movflags +faststart final.mp4
+          else
+            echo "Fallback: single-pass loudnorm"
+            "$FF" -v error -y -i video.mp4 -i "$VOICE" -af \
+              "loudnorm=I=-14:TP=-1.5:LRA=11" \
+              -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart final.mp4
+          fi
+          echo "--- loudness final (ukur ulang) ---"
+          "$FF" -v info -i final.mp4 -vn -af "loudnorm=print_format=json" -f null - 2>&1 | grep -A12 '"input_i"' || true
+          "$FP" -v error -show_entries stream=codec_type,codec_name -show_entries format=duration -of default=noprint_wrappers=1 final.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-${{ inputs.label }}
+          path: final.mp4
+          retention-days: 7
+          if-no-files-found: error
