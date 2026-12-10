@@ -1,0 +1,400 @@
+{
+ "duration": 99.921625,
+ "frames30": 2998,
+ "source": "silence-align (cost 7.85)",
+ "segments": [
+  [
+   0.0,
+   1.295583
+  ],
+  [
+   1.559167,
+   3.125042
+  ],
+  [
+   3.58775,
+   7.470125
+  ],
+  [
+   8.043,
+   13.144667
+  ],
+  [
+   13.714875,
+   15.858
+  ],
+  [
+   16.25275,
+   21.72875
+  ],
+  [
+   22.109833,
+   22.164292
+  ],
+  [
+   22.743417,
+   22.80275
+  ],
+  [
+   23.268792,
+   23.504917
+  ],
+  [
+   23.824042,
+   29.091583
+  ],
+  [
+   29.612667,
+   33.447667
+  ],
+  [
+   33.831417,
+   38.08525
+  ],
+  [
+   38.870917,
+   40.155625
+  ],
+  [
+   40.483,
+   43.60275
+  ],
+  [
+   43.965375,
+   50.754542
+  ],
+  [
+   51.182917,
+   54.653375
+  ],
+  [
+   55.040875,
+   58.403208
+  ],
+  [
+   58.797583,
+   61.137458
+  ],
+  [
+   61.539542,
+   62.609083
+  ],
+  [
+   62.89325,
+   64.644667
+  ],
+  [
+   65.131958,
+   67.173417
+  ],
+  [
+   67.490333,
+   69.265208
+  ],
+  [
+   69.79775,
+   71.461208
+  ],
+  [
+   72.1265,
+   73.302375
+  ],
+  [
+   73.757833,
+   75.095875
+  ],
+  [
+   75.397,
+   77.446708
+  ],
+  [
+   77.725083,
+   79.901917
+  ],
+  [
+   80.400667,
+   81.827667
+  ],
+  [
+   82.109292,
+   88.366458
+  ],
+  [
+   88.621458,
+   89.553333
+  ],
+  [
+   89.968625,
+   92.770833
+  ],
+  [
+   93.076458,
+   94.31725
+  ],
+  [
+   94.685792,
+   95.331875
+  ],
+  [
+   95.845083,
+   99.921625
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Tidak ada transaksi.",
+   "s": 0.0,
+   "e": 1.296
+  },
+  {
+   "text": "Saldonya tetap berkurang.",
+   "s": 1.559,
+   "e": 3.125
+  },
+  {
+   "text": "Andi menjaga kios pulsa dua puluh empat jam di pinggir jalan itu sendirian.",
+   "s": 3.588,
+   "e": 7.47
+  },
+  {
+   "text": "Setiap malam,",
+   "s": 8.043,
+   "e": 8.803
+  },
+  {
+   "text": "saldo depositnya berkurang sepuluh ribu,",
+   "s": 8.803,
+   "e": 11.028
+  },
+  {
+   "text": "padahal tidak ada pembeli yang datang.",
+   "s": 11.028,
+   "e": 13.145
+  },
+  {
+   "text": "Malam itu Andi memutuskan begadang.",
+   "s": 13.715,
+   "e": 15.858
+  },
+  {
+   "text": "Lampu kios menyala hangat,",
+   "s": 16.253,
+   "e": 17.877
+  },
+  {
+   "text": "jalanan di luar sepi,",
+   "s": 17.877,
+   "e": 19.201
+  },
+  {
+   "text": "dan dari atas meja terdengar bunyi pelan.",
+   "s": 19.201,
+   "e": 21.729
+  },
+  {
+   "text": "Tek...",
+   "s": 22.11,
+   "e": 22.164
+  },
+  {
+   "text": "Tek...",
+   "s": 22.743,
+   "e": 22.803
+  },
+  {
+   "text": "Tek...",
+   "s": 23.269,
+   "e": 23.505
+  },
+  {
+   "text": "Di atas meja,",
+   "s": 23.824,
+   "e": 24.702
+  },
+  {
+   "text": "di samping mesin EDC,",
+   "s": 24.702,
+   "e": 26.082
+  },
+  {
+   "text": "duduk seorang anak kecil botak berkepala besar.",
+   "s": 26.082,
+   "e": 29.092
+  },
+  {
+   "text": "Dua matanya yang besar menatap Andi,",
+   "s": 29.613,
+   "e": 31.901
+  },
+  {
+   "text": "polos,",
+   "s": 31.901,
+   "e": 32.334
+  },
+  {
+   "text": "tanpa rasa takut,",
+   "s": 32.334,
+   "e": 33.448
+  },
+  {
+   "text": "sementara dua lengan kecilnya menekan-nekan tombol mesin itu seperti mainan.",
+   "s": 33.831,
+   "e": 38.085
+  },
+  {
+   "text": "Andi menahan napas.",
+   "s": 38.871,
+   "e": 40.156
+  },
+  {
+   "text": "Anak itu tidak mengambil uang,",
+   "s": 40.483,
+   "e": 42.21
+  },
+  {
+   "text": "tidak mengambil apa pun.",
+   "s": 42.21,
+   "e": 43.603
+  },
+  {
+   "text": "Ia hanya menekan angka,",
+   "s": 43.965,
+   "e": 45.42
+  },
+  {
+   "text": "satu demi satu,",
+   "s": 45.42,
+   "e": 46.39
+  },
+  {
+   "text": "pelan dan teratur,",
+   "s": 46.39,
+   "e": 47.542
+  },
+  {
+   "text": "seperti sedang menelepon seseorang yang ia rindukan.",
+   "s": 47.542,
+   "e": 50.755
+  },
+  {
+   "text": "Andi memberanikan diri mendekat dan membaca layar mesin itu.",
+   "s": 51.183,
+   "e": 54.653
+  },
+  {
+   "text": "Angka-angka yang ditekan anak itu membentuk sebuah nomor telepon.",
+   "s": 55.041,
+   "e": 58.403
+  },
+  {
+   "text": "Nomor yang Andi hafal di luar kepala.",
+   "s": 58.798,
+   "e": 61.137
+  },
+  {
+   "text": "Nomor telepon ayahnya,",
+   "s": 61.54,
+   "e": 62.609
+  },
+  {
+   "text": "yang sudah meninggal lima tahun lalu.",
+   "s": 62.893,
+   "e": 64.645
+  },
+  {
+   "text": "Tiba-tiba layar mesin itu berkedip...",
+   "s": 65.132,
+   "e": 67.173
+  },
+  {
+   "text": "dan satu pesan muncul di sana:",
+   "s": 67.49,
+   "e": 69.265
+  },
+  {
+   "text": "pulsamu sudah sampai,",
+   "s": 69.798,
+   "e": 71.153
+  },
+  {
+   "text": "nak.",
+   "s": 71.153,
+   "e": 71.461
+  },
+  {
+   "text": "Tangan Andi gemetar...",
+   "s": 72.126,
+   "e": 73.302
+  },
+  {
+   "text": "Dulu,",
+   "s": 73.758,
+   "e": 74.14
+  },
+  {
+   "text": "setiap gajian,",
+   "s": 74.14,
+   "e": 75.096
+  },
+  {
+   "text": "ayahnya selalu mengirimi Andi pulsa,",
+   "s": 75.397,
+   "e": 77.447
+  },
+  {
+   "text": "bahkan di bulan terakhir sebelum ia pergi.",
+   "s": 77.725,
+   "e": 79.902
+  },
+  {
+   "text": "Anak kecil itu tersenyum,",
+   "s": 80.401,
+   "e": 81.828
+  },
+  {
+   "text": "mengangkat dua lengan kecilnya seperti melambai,",
+   "s": 82.109,
+   "e": 84.708
+  },
+  {
+   "text": "lalu melompat turun dari meja dan berlari ke ujung jalan yang gelap,",
+   "s": 84.708,
+   "e": 88.366
+  },
+  {
+   "text": "sampai hilang.",
+   "s": 88.621,
+   "e": 89.553
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 89.969,
+   "e": 90.786
+  },
+  {
+   "text": "saldo deposit Andi kembali penuh,",
+   "s": 90.786,
+   "e": 92.771
+  },
+  {
+   "text": "ditambah sepuluh ribu.",
+   "s": 93.076,
+   "e": 94.317
+  },
+  {
+   "text": "Tiap malam.",
+   "s": 94.686,
+   "e": 95.332
+  },
+  {
+   "text": "Dan malam ini...",
+   "s": 95.845,
+   "e": 97.289
+  },
+  {
+   "text": "Mesin EDC itu menyala sendiri.",
+   "s": 97.289,
+   "e": 99.922
+  }
+ ]
+}
