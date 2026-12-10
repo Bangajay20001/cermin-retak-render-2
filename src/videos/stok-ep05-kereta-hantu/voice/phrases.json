@@ -1,0 +1,396 @@
+{
+ "duration": 91.692958,
+ "frames30": 2751,
+ "source": "silence-align (cost 5.11)",
+ "segments": [
+  [
+   0.0,
+   1.32975
+  ],
+  [
+   1.664875,
+   2.954
+  ],
+  [
+   3.5965,
+   8.02675
+  ],
+  [
+   8.585292,
+   13.425583
+  ],
+  [
+   13.989958,
+   17.80875
+  ],
+  [
+   18.2895,
+   19.204625
+  ],
+  [
+   19.685875,
+   21.507458
+  ],
+  [
+   22.1045,
+   24.134833
+  ],
+  [
+   24.5435,
+   27.432042
+  ],
+  [
+   27.805542,
+   30.481125
+  ],
+  [
+   30.795292,
+   35.143083
+  ],
+  [
+   35.657375,
+   41.249083
+  ],
+  [
+   41.78625,
+   43.861125
+  ],
+  [
+   44.217417,
+   45.79625
+  ],
+  [
+   46.123292,
+   47.060417
+  ],
+  [
+   47.526042,
+   48.699375
+  ],
+  [
+   49.143667,
+   51.629833
+  ],
+  [
+   51.947625,
+   54.208583
+  ],
+  [
+   54.612625,
+   56.88225
+  ],
+  [
+   57.36575,
+   58.305
+  ],
+  [
+   58.656458,
+   59.935667
+  ],
+  [
+   60.473,
+   62.310125
+  ],
+  [
+   62.745083,
+   65.088083
+  ],
+  [
+   65.5075,
+   66.368
+  ],
+  [
+   66.673708,
+   68.130292
+  ],
+  [
+   68.583292,
+   69.278042
+  ],
+  [
+   69.616625,
+   72.172042
+  ],
+  [
+   72.554625,
+   77.429083
+  ],
+  [
+   77.856417,
+   82.775417
+  ],
+  [
+   83.149833,
+   85.299833
+  ],
+  [
+   85.580667,
+   86.86025
+  ],
+  [
+   87.178125,
+   88.685417
+  ],
+  [
+   89.144667,
+   91.692958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Palang itu turun sendiri.",
+   "s": 0.0,
+   "e": 1.33
+  },
+  {
+   "text": "Tidak ada kereta yang lewat.",
+   "s": 1.665,
+   "e": 2.954
+  },
+  {
+   "text": "Pak Sardi penjaga palang pintu di perlintasan sepi ini sudah dua puluh tahun.",
+   "s": 3.596,
+   "e": 8.027
+  },
+  {
+   "text": "Tiap malam ia duduk di gardu kecil,",
+   "s": 8.585,
+   "e": 10.521
+  },
+  {
+   "text": "menunggu kereta lewat,",
+   "s": 10.521,
+   "e": 11.758
+  },
+  {
+   "text": "lalu menaikkan palangnya lagi.",
+   "s": 11.758,
+   "e": 13.426
+  },
+  {
+   "text": "Lampu gardu menyala kuning,",
+   "s": 13.99,
+   "e": 15.54
+  },
+  {
+   "text": "dan rel di luar berkilat di bawah bulan.",
+   "s": 15.54,
+   "e": 17.809
+  },
+  {
+   "text": "Pekerjaannya sepi.",
+   "s": 18.29,
+   "e": 19.205
+  },
+  {
+   "text": "Tapi malam ini,",
+   "s": 19.686,
+   "e": 20.657
+  },
+  {
+   "text": "sepinya lain.",
+   "s": 20.657,
+   "e": 21.507
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 22.105,
+   "e": 22.815
+  },
+  {
+   "text": "palang itu turun sendiri.",
+   "s": 22.815,
+   "e": 24.135
+  },
+  {
+   "text": "Tidak ada suara kereta.",
+   "s": 24.544,
+   "e": 25.804
+  },
+  {
+   "text": "Tidak ada lampu dari kejauhan.",
+   "s": 25.804,
+   "e": 27.432
+  },
+  {
+   "text": "Pak Sardi berdiri,",
+   "s": 27.806,
+   "e": 28.961
+  },
+  {
+   "text": "menatap rel yang kosong.",
+   "s": 28.961,
+   "e": 30.481
+  },
+  {
+   "text": "Di seberang rel,",
+   "s": 30.795,
+   "e": 31.808
+  },
+  {
+   "text": "seorang kondektur berseragam tua berdiri di tepi jalan.",
+   "s": 31.808,
+   "e": 35.143
+  },
+  {
+   "text": "Seragamnya lusuh,",
+   "s": 35.657,
+   "e": 36.751
+  },
+  {
+   "text": "topinya miring,",
+   "s": 36.751,
+   "e": 37.724
+  },
+  {
+   "text": "tapi lambaian tangannya sopan,",
+   "s": 37.724,
+   "e": 39.608
+  },
+  {
+   "text": "seperti menyapa penumpang.",
+   "s": 39.608,
+   "e": 41.249
+  },
+  {
+   "text": "Ia melambaikan tangan,",
+   "s": 41.786,
+   "e": 43.112
+  },
+  {
+   "text": "pelan-pelan.",
+   "s": 43.112,
+   "e": 43.861
+  },
+  {
+   "text": "Matanya besar dan kosong.",
+   "s": 44.217,
+   "e": 45.796
+  },
+  {
+   "text": "Ia tersenyum.",
+   "s": 46.123,
+   "e": 47.06
+  },
+  {
+   "text": "Pak Sardi tidak bergerak.",
+   "s": 47.526,
+   "e": 48.699
+  },
+  {
+   "text": "Kondektur itu tidak bicara sepatah kata pun.",
+   "s": 49.144,
+   "e": 51.63
+  },
+  {
+   "text": "Ia mengeluarkan jam saku dari seragamnya.",
+   "s": 51.948,
+   "e": 54.209
+  },
+  {
+   "text": "Ia membukanya,",
+   "s": 54.613,
+   "e": 55.486
+  },
+  {
+   "text": "lalu menunjuk jarumnya.",
+   "s": 55.486,
+   "e": 56.882
+  },
+  {
+   "text": "Jarum itu berhenti.",
+   "s": 57.366,
+   "e": 58.305
+  },
+  {
+   "text": "Berhenti di tengah malam.",
+   "s": 58.656,
+   "e": 59.936
+  },
+  {
+   "text": "Pak Sardi menatap jam itu lama.",
+   "s": 60.473,
+   "e": 62.31
+  },
+  {
+   "text": "Lalu ia melihat ke jam di dinding gardunya.",
+   "s": 62.745,
+   "e": 65.088
+  },
+  {
+   "text": "Jarumnya sama.",
+   "s": 65.507,
+   "e": 66.368
+  },
+  {
+   "text": "Berhenti di jam yang sama.",
+   "s": 66.674,
+   "e": 68.13
+  },
+  {
+   "text": "Dan ia ingat.",
+   "s": 68.583,
+   "e": 69.278
+  },
+  {
+   "text": "Dua puluh tahun lalu,",
+   "s": 69.617,
+   "e": 70.813
+  },
+  {
+   "text": "di perlintasan ini juga,",
+   "s": 70.813,
+   "e": 72.172
+  },
+  {
+   "text": "ia pernah tertabrak kereta saat menjaga palang.",
+   "s": 72.555,
+   "e": 75.34
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 75.34,
+   "e": 76.152
+  },
+  {
+   "text": "palang itu naik lagi.",
+   "s": 76.152,
+   "e": 77.429
+  },
+  {
+   "text": "Orang-orang lewat seperti biasa.",
+   "s": 77.856,
+   "e": 79.583
+  },
+  {
+   "text": "Tidak ada yang ingat siapa yang menjaga perlintasan semalam.",
+   "s": 79.583,
+   "e": 82.775
+  },
+  {
+   "text": "Di gardu,",
+   "s": 83.15,
+   "e": 83.662
+  },
+  {
+   "text": "jam dinding itu masih berhenti.",
+   "s": 83.662,
+   "e": 85.3
+  },
+  {
+   "text": "Dan di atas meja,",
+   "s": 85.581,
+   "e": 86.86
+  },
+  {
+   "text": "ada satu jam saku tua.",
+   "s": 87.178,
+   "e": 88.685
+  },
+  {
+   "text": "Tidak ada yang tahu dari mana jam itu datang.",
+   "s": 89.145,
+   "e": 91.693
+  }
+ ]
+}

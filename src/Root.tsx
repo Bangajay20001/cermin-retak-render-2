@@ -4,6 +4,7 @@ import { StarterTest, STARTER_FRAMES } from "./videos/_starter/test/StarterTest"
 import { Dutchman, DUTCHMAN_FRAMES } from "./videos/dutchman/Dutchman";
 import { Kuntilanak, KUNTILANAK_FRAMES } from "./videos/kuntilanak/Kuntilanak";
 import { KuntilanakEp2, KUNTILANAK_EP2_FRAMES } from "./videos/kuntilanak-ep2/KuntilanakEp2";
+import { KeretaHantu, KERETA_HANTU_FRAMES } from "./videos/stok-ep05-kereta-hantu/KeretaHantu";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -13,5 +14,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Dutchman" component={Dutchman} durationInFrames={DUTCHMAN_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Kuntilanak" component={Kuntilanak} durationInFrames={KUNTILANAK_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="KuntilanakEp2" component={KuntilanakEp2} durationInFrames={KUNTILANAK_EP2_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="KeretaHantu" component={KeretaHantu} durationInFrames={KERETA_HANTU_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
