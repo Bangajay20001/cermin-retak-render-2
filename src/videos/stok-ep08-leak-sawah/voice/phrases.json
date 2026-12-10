@@ -1,0 +1,440 @@
+{
+ "duration": 102.300083,
+ "frames30": 3069,
+ "source": "silence-align (cost 6.80)",
+ "segments": [
+  [
+   0.0,
+   2.271708
+  ],
+  [
+   2.598292,
+   11.984708
+  ],
+  [
+   12.384083,
+   15.649667
+  ],
+  [
+   15.979875,
+   18.78225
+  ],
+  [
+   19.254,
+   21.746167
+  ],
+  [
+   22.001542,
+   24.254042
+  ],
+  [
+   24.583083,
+   26.000167
+  ],
+  [
+   26.416042,
+   31.967708
+  ],
+  [
+   32.6155,
+   33.647125
+  ],
+  [
+   33.935458,
+   36.581208
+  ],
+  [
+   36.892583,
+   47.664042
+  ],
+  [
+   47.982292,
+   49.155208
+  ],
+  [
+   49.460792,
+   50.47525
+  ],
+  [
+   50.872958,
+   52.687792
+  ],
+  [
+   53.02325,
+   55.232333
+  ],
+  [
+   55.622208,
+   57.36225
+  ],
+  [
+   57.633125,
+   64.325708
+  ],
+  [
+   64.61375,
+   77.383542
+  ],
+  [
+   77.777833,
+   86.090583
+  ],
+  [
+   86.364208,
+   89.832833
+  ],
+  [
+   90.136792,
+   94.290667
+  ],
+  [
+   94.62225,
+   96.595083
+  ],
+  [
+   96.847,
+   100.435333
+  ],
+  [
+   100.708375,
+   102.300083
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Api itu terbang sendiri di atas sawah.",
+   "s": 0.0,
+   "e": 2.272
+  },
+  {
+   "text": "Tiap malam.",
+   "s": 2.598,
+   "e": 3.465
+  },
+  {
+   "text": "Made petani di desa ini.",
+   "s": 3.465,
+   "e": 5.27
+  },
+  {
+   "text": "Tiap malam ia berjaga di gubuknya,",
+   "s": 5.27,
+   "e": 7.797
+  },
+  {
+   "text": "menjaga padi dari hama.",
+   "s": 7.797,
+   "e": 9.53
+  },
+  {
+   "text": "Tapi seminggu ini,",
+   "s": 9.53,
+   "e": 10.902
+  },
+  {
+   "text": "ada yang aneh.",
+   "s": 10.902,
+   "e": 11.985
+  },
+  {
+   "text": "Di atas padi,",
+   "s": 12.384,
+   "e": 13.298
+  },
+  {
+   "text": "ada api kecil yang terbang sendiri.",
+   "s": 13.298,
+   "e": 15.65
+  },
+  {
+   "text": "Tidak ada yang menyalakan.",
+   "s": 15.98,
+   "e": 17.381
+  },
+  {
+   "text": "Tidak ada yang memadamkan.",
+   "s": 17.381,
+   "e": 18.782
+  },
+  {
+   "text": "Malam itu,",
+   "s": 19.254,
+   "e": 19.995
+  },
+  {
+   "text": "Made sengaja tidak tidur.",
+   "s": 19.995,
+   "e": 21.746
+  },
+  {
+   "text": "Ia duduk di depan gubuk,",
+   "s": 22.002,
+   "e": 23.445
+  },
+  {
+   "text": "dan menunggu.",
+   "s": 23.445,
+   "e": 24.254
+  },
+  {
+   "text": "Api itu datang lagi.",
+   "s": 24.583,
+   "e": 26.0
+  },
+  {
+   "text": "Terbang pelan,",
+   "s": 26.416,
+   "e": 27.407
+  },
+  {
+   "text": "di atas padi,",
+   "s": 27.407,
+   "e": 28.333
+  },
+  {
+   "text": "lalu turun.",
+   "s": 28.333,
+   "e": 29.126
+  },
+  {
+   "text": "Mendarat di pematang,",
+   "s": 29.126,
+   "e": 30.58
+  },
+  {
+   "text": "tepat di depan Made.",
+   "s": 30.58,
+   "e": 31.968
+  },
+  {
+   "text": "Api itu berubah.",
+   "s": 32.615,
+   "e": 33.647
+  },
+  {
+   "text": "Di depan Made,",
+   "s": 33.935,
+   "e": 34.858
+  },
+  {
+   "text": "kini berdiri perempuan tua.",
+   "s": 34.858,
+   "e": 36.581
+  },
+  {
+   "text": "Rambutnya panjang,",
+   "s": 36.893,
+   "e": 38.23
+  },
+  {
+   "text": "merah seperti api.",
+   "s": 38.23,
+   "e": 39.568
+  },
+  {
+   "text": "Matanya besar,",
+   "s": 39.568,
+   "e": 40.624
+  },
+  {
+   "text": "menyala.",
+   "s": 40.624,
+   "e": 41.257
+  },
+  {
+   "text": "Dua lengannya terangkat,",
+   "s": 41.257,
+   "e": 43.018
+  },
+  {
+   "text": "mengarah ke Made.",
+   "s": 43.018,
+   "e": 44.285
+  },
+  {
+   "text": "Dan dari mulutnya,",
+   "s": 44.285,
+   "e": 45.622
+  },
+  {
+   "text": "menjulur lidah yang panjang.",
+   "s": 45.622,
+   "e": 47.664
+  },
+  {
+   "text": "Made tidak lari.",
+   "s": 47.982,
+   "e": 49.155
+  },
+  {
+   "text": "Ia hanya menatap,",
+   "s": 49.461,
+   "e": 50.475
+  },
+  {
+   "text": "dan perempuan itu menatap balik.",
+   "s": 50.873,
+   "e": 52.688
+  },
+  {
+   "text": "Lalu perempuan itu menunjuk ke arah padi.",
+   "s": 53.023,
+   "e": 55.232
+  },
+  {
+   "text": "Made mengikuti arah tangannya.",
+   "s": 55.622,
+   "e": 57.362
+  },
+  {
+   "text": "Di sana,",
+   "s": 57.633,
+   "e": 58.318
+  },
+  {
+   "text": "di antara batang padi,",
+   "s": 58.318,
+   "e": 60.067
+  },
+  {
+   "text": "ada hama yang bersembunyi.",
+   "s": 60.067,
+   "e": 62.12
+  },
+  {
+   "text": "Kecil,",
+   "s": 62.12,
+   "e": 62.653
+  },
+  {
+   "text": "gelap,",
+   "s": 62.653,
+   "e": 63.185
+  },
+  {
+   "text": "merayap pelan.",
+   "s": 63.185,
+   "e": 64.326
+  },
+  {
+   "text": "Perempuan itu mengangkat kedua lengannya.",
+   "s": 64.614,
+   "e": 67.482
+  },
+  {
+   "text": "Cahaya hangat menyebar dari tangannya,",
+   "s": 67.482,
+   "e": 70.145
+  },
+  {
+   "text": "menyapu padi.",
+   "s": 70.145,
+   "e": 71.101
+  },
+  {
+   "text": "Hama-hama itu hilang,",
+   "s": 71.101,
+   "e": 72.603
+  },
+  {
+   "text": "satu per satu.",
+   "s": 72.603,
+   "e": 73.628
+  },
+  {
+   "text": "Padi kembali tegak,",
+   "s": 73.628,
+   "e": 74.993
+  },
+  {
+   "text": "hijau,",
+   "s": 74.993,
+   "e": 75.471
+  },
+  {
+   "text": "seperti baru disiram hujan.",
+   "s": 75.471,
+   "e": 77.384
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 77.778,
+   "e": 78.756
+  },
+  {
+   "text": "Made berjalan ke sawah.",
+   "s": 78.756,
+   "e": 80.432
+  },
+  {
+   "text": "Separuh sawahnya hangus,",
+   "s": 80.432,
+   "e": 82.179
+  },
+  {
+   "text": "hitam.",
+   "s": 82.179,
+   "e": 82.668
+  },
+  {
+   "text": "Tapi separuh lagi,",
+   "s": 82.668,
+   "e": 83.995
+  },
+  {
+   "text": "padinya panen dua kali lipat.",
+   "s": 83.995,
+   "e": 86.091
+  },
+  {
+   "text": "Bulirnya penuh,",
+   "s": 86.364,
+   "e": 87.431
+  },
+  {
+   "text": "berat,",
+   "s": 87.431,
+   "e": 87.898
+  },
+  {
+   "text": "berkilau kena matahari pagi.",
+   "s": 87.898,
+   "e": 89.833
+  },
+  {
+   "text": "Made tersenyum.",
+   "s": 90.137,
+   "e": 91.175
+  },
+  {
+   "text": "Ia tidak tahu harus takut atau berterima kasih.",
+   "s": 91.175,
+   "e": 94.291
+  },
+  {
+   "text": "Malam ini,",
+   "s": 94.622,
+   "e": 95.397
+  },
+  {
+   "text": "api itu kembali.",
+   "s": 95.397,
+   "e": 96.595
+  },
+  {
+   "text": "Terbang pelan di atas sawah.",
+   "s": 96.847,
+   "e": 98.739
+  },
+  {
+   "text": "Tapi bukan di sawah Made.",
+   "s": 98.739,
+   "e": 100.435
+  },
+  {
+   "text": "Di sawah tetangganya.",
+   "s": 100.708,
+   "e": 102.3
+  }
+ ]
+}
