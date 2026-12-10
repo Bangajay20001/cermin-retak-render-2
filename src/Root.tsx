@@ -6,6 +6,7 @@ import { Kuntilanak, KUNTILANAK_FRAMES } from "./videos/kuntilanak/Kuntilanak";
 import { KuntilanakEp2, KUNTILANAK_EP2_FRAMES } from "./videos/kuntilanak-ep2/KuntilanakEp2";
 import { KeretaHantu, KERETA_HANTU_FRAMES } from "./videos/stok-ep05-kereta-hantu/KeretaHantu";
 import { LeakSawah, LEAK_SAWAH_FRAMES } from "./videos/stok-ep08-leak-sawah/LeakSawah";
+import { KuyangPuskesmas, KUYANG_PUSKESMAS_FRAMES } from "./videos/stok-ep11-kuyang-puskesmas/KuyangPuskesmas";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -17,5 +18,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="KuntilanakEp2" component={KuntilanakEp2} durationInFrames={KUNTILANAK_EP2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="KeretaHantu" component={KeretaHantu} durationInFrames={KERETA_HANTU_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="LeakSawah" component={LeakSawah} durationInFrames={LEAK_SAWAH_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="KuyangPuskesmas" component={KuyangPuskesmas} durationInFrames={KUYANG_PUSKESMAS_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

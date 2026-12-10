@@ -1,0 +1,503 @@
+{
+ "duration": 103.77875,
+ "frames30": 3113,
+ "source": "silence-align (cost 7.60)",
+ "segments": [
+  [
+   0.0,
+   2.734708
+  ],
+  [
+   3.068167,
+   3.796333
+  ],
+  [
+   4.478125,
+   7.003542
+  ],
+  [
+   7.398083,
+   8.351917
+  ],
+  [
+   8.801083,
+   11.075375
+  ],
+  [
+   11.415083,
+   14.403042
+  ],
+  [
+   15.005,
+   20.643125
+  ],
+  [
+   21.177208,
+   25.24475
+  ],
+  [
+   26.032,
+   28.575125
+  ],
+  [
+   29.103208,
+   30.17975
+  ],
+  [
+   30.569125,
+   31.218833
+  ],
+  [
+   31.584375,
+   33.891917
+  ],
+  [
+   34.446292,
+   35.664333
+  ],
+  [
+   36.06975,
+   36.560917
+  ],
+  [
+   36.849208,
+   38.547042
+  ],
+  [
+   38.871333,
+   40.513458
+  ],
+  [
+   40.806333,
+   41.728
+  ],
+  [
+   42.031,
+   43.482167
+  ],
+  [
+   43.978542,
+   46.350792
+  ],
+  [
+   46.736042,
+   49.930292
+  ],
+  [
+   50.547,
+   52.529583
+  ],
+  [
+   53.061,
+   55.6635
+  ],
+  [
+   56.311833,
+   57.168333
+  ],
+  [
+   57.569792,
+   58.293833
+  ],
+  [
+   58.57075,
+   59.468333
+  ],
+  [
+   59.98525,
+   61.0715
+  ],
+  [
+   61.43625,
+   64.846917
+  ],
+  [
+   65.281875,
+   66.435875
+  ],
+  [
+   66.805625,
+   67.454208
+  ],
+  [
+   67.854792,
+   68.368792
+  ],
+  [
+   68.933333,
+   72.120708
+  ],
+  [
+   72.468917,
+   74.06125
+  ],
+  [
+   74.551542,
+   77.086
+  ],
+  [
+   77.454708,
+   78.224667
+  ],
+  [
+   78.7745,
+   80.7995
+  ],
+  [
+   81.311125,
+   84.341292
+  ],
+  [
+   84.861083,
+   86.483333
+  ],
+  [
+   86.803625,
+   87.872167
+  ],
+  [
+   88.2695,
+   89.918625
+  ],
+  [
+   90.328708,
+   91.216375
+  ],
+  [
+   91.757667,
+   93.104583
+  ],
+  [
+   93.407167,
+   94.881875
+  ],
+  [
+   95.456083,
+   96.932042
+  ],
+  [
+   97.289417,
+   98.464667
+  ],
+  [
+   98.896333,
+   99.618208
+  ],
+  [
+   99.981667,
+   103.77875
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Yang menempel di jendela itu bukan kelelawar.",
+   "s": 0.0,
+   "e": 2.735
+  },
+  {
+   "text": "Itu kepala.",
+   "s": 3.068,
+   "e": 3.796
+  },
+  {
+   "text": "Sari bidan jaga malam di puskesmas desa.",
+   "s": 4.478,
+   "e": 7.004
+  },
+  {
+   "text": "Puskesmas itu kecil.",
+   "s": 7.398,
+   "e": 8.352
+  },
+  {
+   "text": "Satu ruang periksa,",
+   "s": 8.801,
+   "e": 9.91
+  },
+  {
+   "text": "satu ruang bersalin,",
+   "s": 9.91,
+   "e": 11.075
+  },
+  {
+   "text": "dan meja jaga di dekat jendela besar yang menghadap jalan.",
+   "s": 11.415,
+   "e": 14.403
+  },
+  {
+   "text": "Sore tadi,",
+   "s": 15.005,
+   "e": 15.679
+  },
+  {
+   "text": "seorang ibu melahirkan bayi perempuan di ruang bersalin.",
+   "s": 15.679,
+   "e": 19.172
+  },
+  {
+   "text": "Sehat.",
+   "s": 19.172,
+   "e": 19.601
+  },
+  {
+   "text": "Tangisnya keras.",
+   "s": 19.601,
+   "e": 20.643
+  },
+  {
+   "text": "Sari mencatat namanya di buku jaga,",
+   "s": 21.177,
+   "e": 23.24
+  },
+  {
+   "text": "lalu duduk menunggu malam selesai.",
+   "s": 23.24,
+   "e": 25.245
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 26.032,
+   "e": 26.79
+  },
+  {
+   "text": "lampu puskesmas berkedip sekali.",
+   "s": 26.79,
+   "e": 28.575
+  },
+  {
+   "text": "Lalu ada suara.",
+   "s": 29.103,
+   "e": 30.18
+  },
+  {
+   "text": "Bukan ketukan.",
+   "s": 30.569,
+   "e": 31.219
+  },
+  {
+   "text": "Seperti sesuatu yang menempel di kaca.",
+   "s": 31.584,
+   "e": 33.892
+  },
+  {
+   "text": "Sari menoleh ke jendela.",
+   "s": 34.446,
+   "e": 35.664
+  },
+  {
+   "text": "Di luar,",
+   "s": 36.07,
+   "e": 36.561
+  },
+  {
+   "text": "ada kepala perempuan melayang.",
+   "s": 36.849,
+   "e": 38.547
+  },
+  {
+   "text": "Rambutnya panjang terurai.",
+   "s": 38.871,
+   "e": 40.513
+  },
+  {
+   "text": "Di bawah dagunya,",
+   "s": 40.806,
+   "e": 41.728
+  },
+  {
+   "text": "isi perutnya bergelantungan.",
+   "s": 42.031,
+   "e": 43.482
+  },
+  {
+   "text": "Matanya besar,",
+   "s": 43.979,
+   "e": 44.891
+  },
+  {
+   "text": "menatap lurus ke dalam.",
+   "s": 44.891,
+   "e": 46.351
+  },
+  {
+   "text": "Dua lengan kecilnya terangkat,",
+   "s": 46.736,
+   "e": 48.283
+  },
+  {
+   "text": "menunjuk ke arah ruang bersalin.",
+   "s": 48.283,
+   "e": 49.93
+  },
+  {
+   "text": "Kepala itu berbisik.",
+   "s": 50.547,
+   "e": 51.737
+  },
+  {
+   "text": "Pelan sekali.",
+   "s": 51.737,
+   "e": 52.53
+  },
+  {
+   "text": "Ia menyebut nama bayi yang baru lahir sore tadi.",
+   "s": 53.061,
+   "e": 55.663
+  },
+  {
+   "text": "Sari tidak lari.",
+   "s": 56.312,
+   "e": 57.168
+  },
+  {
+   "text": "Ia berdiri,",
+   "s": 57.57,
+   "e": 58.294
+  },
+  {
+   "text": "dan membuka pintu.",
+   "s": 58.571,
+   "e": 59.468
+  },
+  {
+   "text": "Kepala itu tidak masuk.",
+   "s": 59.985,
+   "e": 61.072
+  },
+  {
+   "text": "Ia hanya melayang di ambang jendela,",
+   "s": 61.436,
+   "e": 63.439
+  },
+  {
+   "text": "menatap Sari lama sekali.",
+   "s": 63.439,
+   "e": 64.847
+  },
+  {
+   "text": "Lalu matanya berubah.",
+   "s": 65.282,
+   "e": 66.436
+  },
+  {
+   "text": "Bukan marah.",
+   "s": 66.806,
+   "e": 67.454
+  },
+  {
+   "text": "Sedih.",
+   "s": 67.855,
+   "e": 68.369
+  },
+  {
+   "text": "Di bawah cahaya lampu,",
+   "s": 68.933,
+   "e": 70.176
+  },
+  {
+   "text": "Sari melihat wajah itu lebih jelas.",
+   "s": 70.176,
+   "e": 72.121
+  },
+  {
+   "text": "Hidungnya.",
+   "s": 72.469,
+   "e": 73.345
+  },
+  {
+   "text": "Dagunya.",
+   "s": 73.345,
+   "e": 74.061
+  },
+  {
+   "text": "Wajah itu seperti wajah di foto lama di rumahnya.",
+   "s": 74.552,
+   "e": 77.086
+  },
+  {
+   "text": "Foto ibunya.",
+   "s": 77.455,
+   "e": 78.225
+  },
+  {
+   "text": "Ibunya meninggal saat melahirkan Sari.",
+   "s": 78.775,
+   "e": 80.799
+  },
+  {
+   "text": "Kepala itu mundur pelan,",
+   "s": 81.311,
+   "e": 82.64
+  },
+  {
+   "text": "lalu menghilang ke dalam gelap.",
+   "s": 82.64,
+   "e": 84.341
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 84.861,
+   "e": 85.672
+  },
+  {
+   "text": "di meja jaga,",
+   "s": 85.672,
+   "e": 86.483
+  },
+  {
+   "text": "ada bunga kamboja.",
+   "s": 86.804,
+   "e": 87.872
+  },
+  {
+   "text": "Di bawahnya,",
+   "s": 88.269,
+   "e": 88.961
+  },
+  {
+   "text": "selembar catatan.",
+   "s": 88.961,
+   "e": 89.919
+  },
+  {
+   "text": "Tulisannya rapi.",
+   "s": 90.329,
+   "e": 91.216
+  },
+  {
+   "text": "\"Jaga dia baik-baik.",
+   "s": 91.758,
+   "e": 93.105
+  },
+  {
+   "text": "Seperti kamu dijaga dulu.\"",
+   "s": 93.407,
+   "e": 94.882
+  },
+  {
+   "text": "Sari menatap ruang bersalin.",
+   "s": 95.456,
+   "e": 96.932
+  },
+  {
+   "text": "Bayi itu tidur nyenyak.",
+   "s": 97.289,
+   "e": 98.465
+  },
+  {
+   "text": "Dan di jendela,",
+   "s": 98.896,
+   "e": 99.618
+  },
+  {
+   "text": "masih ada bekas telapak tangan kecil.",
+   "s": 99.982,
+   "e": 102.867
+  },
+  {
+   "text": "Dari dalam.",
+   "s": 102.867,
+   "e": 103.779
+  }
+ ]
+}
