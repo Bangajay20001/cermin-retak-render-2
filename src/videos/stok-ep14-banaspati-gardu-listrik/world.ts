@@ -516,7 +516,16 @@ export class World {
     this.fireflies.update(t, 1920);
     // ---- door + red glow + handprint per flight ----
     const openU = this.doorOpen(id, f);
-    this.doorGroup.rotation.y = -1.35 * openU; // swings outward toward the road
+    // F9 FIX (2026-12-10, perbaikan pasca-QC farm run 48530040613): at the standard
+    // 77° (-1.35 rad) the open door is edge-on to the F9 close-up camera and its
+    // free edge lands exactly on Joko (-0.3, -4.4), splitting his face down the
+    // middle for the whole flight (f1611-1863). F9 ONLY opens to 110° (-1.92 rad)
+    // so the free edge swings clear LEFT of Joko. F8/F11/F13 KEEP 77° — their Joko
+    // stands at x -1.0/-1.1, where 110° WOULD split him (v1 lesson: 109° global
+    // put the door tip exactly on Joko in F8/F11/F13). Door is static within F9
+    // (openU = 1); the angle change is masked by the F8->F9 / F9->F10 dissolves.
+    const maxAngle = id === 9 ? 1.92 : 1.35;
+    this.doorGroup.rotation.y = -maxAngle * openU; // swings outward toward the road
     const night = light === "night";
     const crackU = night ? (1 - openU) : 0; // crack glow only while the door is closed at night
     const pulse = heartbeat(t);
