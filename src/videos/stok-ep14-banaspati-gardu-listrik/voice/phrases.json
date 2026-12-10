@@ -1,0 +1,455 @@
+{
+ "duration": 101.921583,
+ "frames30": 3058,
+ "source": "silence-align (cost 7.26)",
+ "segments": [
+  [
+   0.0,
+   2.113125
+  ],
+  [
+   2.59575,
+   3.874958
+  ],
+  [
+   4.576833,
+   8.787125
+  ],
+  [
+   9.052875,
+   12.304542
+  ],
+  [
+   12.99575,
+   14.83425
+  ],
+  [
+   15.173958,
+   15.774167
+  ],
+  [
+   16.206542,
+   17.57225
+  ],
+  [
+   18.154583,
+   20.3535
+  ],
+  [
+   20.642542,
+   22.102708
+  ],
+  [
+   22.427583,
+   25.412667
+  ],
+  [
+   25.960125,
+   29.982458
+  ],
+  [
+   30.618583,
+   31.177
+  ],
+  [
+   31.500125,
+   33.075167
+  ],
+  [
+   33.447792,
+   35.695458
+  ],
+  [
+   36.196,
+   37.502125
+  ],
+  [
+   37.869208,
+   45.118792
+  ],
+  [
+   45.658417,
+   46.583875
+  ],
+  [
+   46.963833,
+   48.689167
+  ],
+  [
+   49.22775,
+   50.482792
+  ],
+  [
+   50.835667,
+   53.73075
+  ],
+  [
+   54.280167,
+   55.210417
+  ],
+  [
+   55.581667,
+   57.007917
+  ],
+  [
+   57.595208,
+   59.822042
+  ],
+  [
+   60.264,
+   62.130833
+  ],
+  [
+   62.709333,
+   63.911583
+  ],
+  [
+   64.239042,
+   66.981042
+  ],
+  [
+   67.4125,
+   68.55025
+  ],
+  [
+   68.86,
+   70.619
+  ],
+  [
+   70.893667,
+   73.682958
+  ],
+  [
+   74.31475,
+   75.166125
+  ],
+  [
+   75.5825,
+   77.060292
+  ],
+  [
+   77.670875,
+   79.0285
+  ],
+  [
+   79.349417,
+   81.980292
+  ],
+  [
+   82.5235,
+   84.803292
+  ],
+  [
+   85.204167,
+   88.705417
+  ],
+  [
+   89.266542,
+   90.924375
+  ],
+  [
+   91.24675,
+   93.515208
+  ],
+  [
+   94.059417,
+   96.901875
+  ],
+  [
+   97.218458,
+   101.921583
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Gardu itu meledak tiap malam Jumat.",
+   "s": 0.0,
+   "e": 2.113
+  },
+  {
+   "text": "Tidak ada yang berani mendekat.",
+   "s": 2.596,
+   "e": 3.875
+  },
+  {
+   "text": "Joko tukang listrik itu sudah tiga kali dipanggil ke gardu di ujung kampung,",
+   "s": 4.577,
+   "e": 8.787
+  },
+  {
+   "text": "dan tiga kali pula ia pulang sebelum sempat membuka pintunya.",
+   "s": 9.053,
+   "e": 12.305
+  },
+  {
+   "text": "Malam Jumat ini,",
+   "s": 12.996,
+   "e": 13.943
+  },
+  {
+   "text": "ia datang juga.",
+   "s": 13.943,
+   "e": 14.834
+  },
+  {
+   "text": "Sendirian.",
+   "s": 15.174,
+   "e": 15.774
+  },
+  {
+   "text": "Hanya bulan yang menemaninya.",
+   "s": 16.207,
+   "e": 17.572
+  },
+  {
+   "text": "Lampu kampung padam,",
+   "s": 18.155,
+   "e": 19.437
+  },
+  {
+   "text": "jalanan gelap,",
+   "s": 19.437,
+   "e": 20.354
+  },
+  {
+   "text": "dan dari celah pintu gardu,",
+   "s": 20.643,
+   "e": 22.103
+  },
+  {
+   "text": "ada cahaya merah yang berdenyut...",
+   "s": 22.428,
+   "e": 24.437
+  },
+  {
+   "text": "seperti jantung.",
+   "s": 24.437,
+   "e": 25.413
+  },
+  {
+   "text": "Joko menahan napas,",
+   "s": 25.96,
+   "e": 27.126
+  },
+  {
+   "text": "lalu membuka pintu gardu itu...",
+   "s": 27.126,
+   "e": 28.991
+  },
+  {
+   "text": "perlahan sekali.",
+   "s": 28.991,
+   "e": 29.982
+  },
+  {
+   "text": "Di dalam,",
+   "s": 30.619,
+   "e": 31.177
+  },
+  {
+   "text": "di antara kabel-kabel yang hangus,",
+   "s": 31.5,
+   "e": 33.075
+  },
+  {
+   "text": "berdiri sosok api berbentuk manusia.",
+   "s": 33.448,
+   "e": 35.695
+  },
+  {
+   "text": "Wajahnya terbaca jelas.",
+   "s": 36.196,
+   "e": 37.502
+  },
+  {
+   "text": "Dua mata besar menyala menatap Joko...",
+   "s": 37.869,
+   "e": 40.187
+  },
+  {
+   "text": "dan dua lengannya yang terbuat dari api terangkat,",
+   "s": 40.187,
+   "e": 43.217
+  },
+  {
+   "text": "menunjuk satu kabel yang putus.",
+   "s": 43.217,
+   "e": 45.119
+  },
+  {
+   "text": "Joko ingin lari.",
+   "s": 45.658,
+   "e": 46.584
+  },
+  {
+   "text": "Tapi kakinya tidak mau bergerak.",
+   "s": 46.964,
+   "e": 48.689
+  },
+  {
+   "text": "Sosok itu tidak menyerang.",
+   "s": 49.228,
+   "e": 50.483
+  },
+  {
+   "text": "Ia hanya berdiri di sana,",
+   "s": 50.836,
+   "e": 52.586
+  },
+  {
+   "text": "diam...",
+   "s": 52.586,
+   "e": 53.125
+  },
+  {
+   "text": "menjaga.",
+   "s": 53.125,
+   "e": 53.731
+  },
+  {
+   "text": "Lalu Joko mengerti...",
+   "s": 54.28,
+   "e": 55.21
+  },
+  {
+   "text": "dan bulu kuduknya berdiri.",
+   "s": 55.582,
+   "e": 57.008
+  },
+  {
+   "text": "Kabel itu putus bukan karena terbakar.",
+   "s": 57.595,
+   "e": 59.822
+  },
+  {
+   "text": "Kabel itu diputuskan...",
+   "s": 60.264,
+   "e": 61.622
+  },
+  {
+   "text": "sengaja.",
+   "s": 61.622,
+   "e": 62.131
+  },
+  {
+   "text": "Dua puluh tahun lalu,",
+   "s": 62.709,
+   "e": 63.912
+  },
+  {
+   "text": "penjaga gardu ini mati tersengat di tempat yang sama.",
+   "s": 64.239,
+   "e": 66.981
+  },
+  {
+   "text": "Dan sejak malam itu,",
+   "s": 67.412,
+   "e": 68.55
+  },
+  {
+   "text": "ia memutus kabel yang berbahaya...",
+   "s": 68.86,
+   "e": 70.619
+  },
+  {
+   "text": "supaya anak-anak kampung tidak bermain di dekat gardu.",
+   "s": 70.894,
+   "e": 73.683
+  },
+  {
+   "text": "Joko menunduk.",
+   "s": 74.315,
+   "e": 75.166
+  },
+  {
+   "text": "Terima kasih,",
+   "s": 75.582,
+   "e": 76.296
+  },
+  {
+   "text": "katanya pelan.",
+   "s": 76.296,
+   "e": 77.06
+  },
+  {
+   "text": "Sosok api itu mengangguk...",
+   "s": 77.671,
+   "e": 79.028
+  },
+  {
+   "text": "lalu padam,",
+   "s": 79.349,
+   "e": 80.021
+  },
+  {
+   "text": "seperti bara yang kehabisan angin.",
+   "s": 80.021,
+   "e": 81.98
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 82.523,
+   "e": 83.321
+  },
+  {
+   "text": "gardu itu menyala normal.",
+   "s": 83.321,
+   "e": 84.803
+  },
+  {
+   "text": "Lampu kampung menyala lagi,",
+   "s": 85.204,
+   "e": 86.69
+  },
+  {
+   "text": "seperti tidak pernah terjadi apa-apa.",
+   "s": 86.69,
+   "e": 88.705
+  },
+  {
+   "text": "Joko menghela napas panjang,",
+   "s": 89.267,
+   "e": 90.924
+  },
+  {
+   "text": "lalu menutup pintu gardu itu...",
+   "s": 91.247,
+   "e": 93.515
+  },
+  {
+   "text": "rapat-rapat.",
+   "s": 94.059,
+   "e": 95.146
+  },
+  {
+   "text": "Tapi di pintu gardu,",
+   "s": 95.146,
+   "e": 96.902
+  },
+  {
+   "text": "ada bekas tangan hangus.",
+   "s": 97.218,
+   "e": 98.688
+  },
+  {
+   "text": "Lima jari...",
+   "s": 98.688,
+   "e": 99.452
+  },
+  {
+   "text": "jelas sekali.",
+   "s": 99.452,
+   "e": 100.275
+  },
+  {
+   "text": "Dan tangan itu...",
+   "s": 100.275,
+   "e": 101.334
+  },
+  {
+   "text": "melambai.",
+   "s": 101.334,
+   "e": 101.922
+  }
+ ]
+}
