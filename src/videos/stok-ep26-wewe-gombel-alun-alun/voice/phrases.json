@@ -1,0 +1,344 @@
+{
+ "duration": 93.265958,
+ "frames30": 2798,
+ "source": "silence-align (cost 5.04)",
+ "segments": [
+  [
+   0.0,
+   3.480417
+  ],
+  [
+   3.792958,
+   5.667833
+  ],
+  [
+   6.087792,
+   14.601417
+  ],
+  [
+   15.051958,
+   19.967083
+  ],
+  [
+   20.295958,
+   20.644625
+  ],
+  [
+   21.011208,
+   22.449875
+  ],
+  [
+   22.783958,
+   26.3865
+  ],
+  [
+   26.864583,
+   28.693125
+  ],
+  [
+   29.009208,
+   30.851625
+  ],
+  [
+   31.2355,
+   36.645208
+  ],
+  [
+   37.18125,
+   38.935833
+  ],
+  [
+   39.215708,
+   44.965
+  ],
+  [
+   45.522167,
+   50.528542
+  ],
+  [
+   50.92925,
+   58.006542
+  ],
+  [
+   58.364375,
+   60.226708
+  ],
+  [
+   60.511042,
+   61.589875
+  ],
+  [
+   61.844583,
+   64.622208
+  ],
+  [
+   64.949583,
+   66.773333
+  ],
+  [
+   67.075417,
+   70.598167
+  ],
+  [
+   70.912208,
+   82.642458
+  ],
+  [
+   82.967,
+   84.533125
+  ],
+  [
+   84.858875,
+   86.017708
+  ],
+  [
+   86.307583,
+   88.754125
+  ],
+  [
+   89.224083,
+   91.397542
+  ],
+  [
+   91.718208,
+   93.265958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia memanggil nama anak yang hilang.",
+   "s": 0.0,
+   "e": 2.16
+  },
+  {
+   "text": "Nama itu nama anakku.",
+   "s": 2.16,
+   "e": 3.48
+  },
+  {
+   "text": "Aku tukang parkir alun-alun itu.",
+   "s": 3.793,
+   "e": 5.668
+  },
+  {
+   "text": "Tiap malam aku duduk di bangku kayu dekat pos kecilku,",
+   "s": 6.088,
+   "e": 9.148
+  },
+  {
+   "text": "menjaga deretan motor di bawah beringin besar,",
+   "s": 9.148,
+   "e": 11.764
+  },
+  {
+   "text": "sampai lampu-lampu alun-alun padam satu demi satu.",
+   "s": 11.764,
+   "e": 14.601
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 15.052,
+   "e": 15.834
+  },
+  {
+   "text": "saat alun-alun tinggal aku sendiri,",
+   "s": 15.834,
+   "e": 17.845
+  },
+  {
+   "text": "suara itu datang dari bawah beringin.",
+   "s": 17.845,
+   "e": 19.967
+  },
+  {
+   "text": "Pelan,",
+   "s": 20.296,
+   "e": 20.645
+  },
+  {
+   "text": "seperti lagu nina bobo.",
+   "s": 21.011,
+   "e": 22.45
+  },
+  {
+   "text": "Daun-daun beringin bergetar pelan,",
+   "s": 22.784,
+   "e": 24.724
+  },
+  {
+   "text": "padahal angin tidak berembus.",
+   "s": 24.724,
+   "e": 26.387
+  },
+  {
+   "text": "Suara itu memanggil nama Bagas,",
+   "s": 26.865,
+   "e": 28.693
+  },
+  {
+   "text": "anakku yang hilang tiga tahun lalu.",
+   "s": 29.009,
+   "e": 30.852
+  },
+  {
+   "text": "Di bawah beringin,",
+   "s": 31.235,
+   "e": 32.284
+  },
+  {
+   "text": "di antara akar yang menonjol dari tanah,",
+   "s": 32.284,
+   "e": 34.548
+  },
+  {
+   "text": "duduk perempuan tua berambut panjang.",
+   "s": 34.548,
+   "e": 36.645
+  },
+  {
+   "text": "Dua matanya besar dan tenang.",
+   "s": 37.181,
+   "e": 38.936
+  },
+  {
+   "text": "Di pangkuannya,",
+   "s": 39.216,
+   "e": 40.216
+  },
+  {
+   "text": "sesuatu yang dibungkus kain —",
+   "s": 40.216,
+   "e": 41.965
+  },
+  {
+   "text": "ia mengayunkannya pelan,",
+   "s": 41.965,
+   "e": 43.528
+  },
+  {
+   "text": "seperti mengayun bayi.",
+   "s": 43.528,
+   "e": 44.965
+  },
+  {
+   "text": "Aku berdiri.",
+   "s": 45.522,
+   "e": 46.27
+  },
+  {
+   "text": "Jantungku berdetak kencang,",
+   "s": 46.27,
+   "e": 47.881
+  },
+  {
+   "text": "tapi kakiku terus melangkah ke arah beringin.",
+   "s": 47.881,
+   "e": 50.529
+  },
+  {
+   "text": "Cahaya lampu alun-alun yang kuning jatuh di wajah perempuan itu.",
+   "s": 50.929,
+   "e": 54.669
+  },
+  {
+   "text": "Wajah yang kukenal dari foto lama di dinding rumah ibuku.",
+   "s": 54.669,
+   "e": 58.007
+  },
+  {
+   "text": "Di dalam kain itu bukan bayi.",
+   "s": 58.364,
+   "e": 60.227
+  },
+  {
+   "text": "Itu boneka kain.",
+   "s": 60.511,
+   "e": 61.59
+  },
+  {
+   "text": "Dan wajah boneka itu wajah Bagas,",
+   "s": 61.845,
+   "e": 64.093
+  },
+  {
+   "text": "anakku.",
+   "s": 64.093,
+   "e": 64.622
+  },
+  {
+   "text": "Perempuan tua itu nenek Bagas.",
+   "s": 64.95,
+   "e": 66.773
+  },
+  {
+   "text": "Ibuku,",
+   "s": 67.075,
+   "e": 67.449
+  },
+  {
+   "text": "yang meninggal sebelum sempat menggendong cucu pertamanya.",
+   "s": 67.449,
+   "e": 70.598
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 70.912,
+   "e": 71.781
+  },
+  {
+   "text": "matahari naik di atas alun-alun.",
+   "s": 71.781,
+   "e": 73.829
+  },
+  {
+   "text": "Aku membuka jok motorku.",
+   "s": 73.829,
+   "e": 75.381
+  },
+  {
+   "text": "Cahaya pagi yang keemasan jatuh di atas jok yang terbuka.",
+   "s": 75.381,
+   "e": 78.981
+  },
+  {
+   "text": "Di sana,",
+   "s": 78.981,
+   "e": 79.539
+  },
+  {
+   "text": "tergeletak boneka kain berwajah Bagas.",
+   "s": 79.539,
+   "e": 81.96
+  },
+  {
+   "text": "Malam ini,",
+   "s": 81.96,
+   "e": 82.642
+  },
+  {
+   "text": "aku jaga lagi.",
+   "s": 82.967,
+   "e": 84.533
+  },
+  {
+   "text": "Beringin itu diam.",
+   "s": 84.859,
+   "e": 86.018
+  },
+  {
+   "text": "Tidak ada lagi yang berayun sendiri di bawahnya.",
+   "s": 86.308,
+   "e": 88.754
+  },
+  {
+   "text": "Tapi boneka itu masih di jok motorku,",
+   "s": 89.224,
+   "e": 91.398
+  },
+  {
+   "text": "menatap ke arah beringin.",
+   "s": 91.718,
+   "e": 93.266
+  }
+ ]
+}
