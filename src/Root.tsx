@@ -10,6 +10,7 @@ import { KuyangPuskesmas, KUYANG_PUSKESMAS_FRAMES } from "./videos/stok-ep11-kuy
 import { BanaspatiGarduListrik, BANASPATI_GARDU_LISTRIK_FRAMES } from "./videos/stok-ep14-banaspati-gardu-listrik/BanaspatiGarduListrik";
 import { TuyulKiosPulsa, TUYUL_KIOS_PULSA_FRAMES } from "./videos/stok-ep17-tuyul-kios-pulsa/TuyulKiosPulsa";
 import { SundelBolongSumurTua, SUNDEL_BOLONG_SUMUR_TUA_FRAMES } from "./videos/stok-ep20-sundel-bolong-sumur-tua/SundelBolongSumurTua";
+import { LawangSewuSeribuPintu, LAWANG_SEWU_SERIBU_PINTU_FRAMES } from "./videos/stok-ep23-lawang-sewu-seribu-pintu/LawangSewuSeribuPintu";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -25,5 +26,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BanaspatiGarduListrik" component={BanaspatiGarduListrik} durationInFrames={BANASPATI_GARDU_LISTRIK_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="TuyulKiosPulsa" component={TuyulKiosPulsa} durationInFrames={TUYUL_KIOS_PULSA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="SundelBolongSumurTua" component={SundelBolongSumurTua} durationInFrames={SUNDEL_BOLONG_SUMUR_TUA_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="LawangSewuSeribuPintu" component={LawangSewuSeribuPintu} durationInFrames={LAWANG_SEWU_SERIBU_PINTU_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

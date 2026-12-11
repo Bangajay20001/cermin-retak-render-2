@@ -1,0 +1,387 @@
+{
+ "duration": 94.729958,
+ "frames30": 2842,
+ "source": "silence-align (cost 8.71)",
+ "segments": [
+  [
+   0.0,
+   1.487208
+  ],
+  [
+   1.833792,
+   3.067125
+  ],
+  [
+   3.4155,
+   7.728708
+  ],
+  [
+   7.9805,
+   9.643292
+  ],
+  [
+   9.917125,
+   14.530583
+  ],
+  [
+   15.178833,
+   17.4615
+  ],
+  [
+   17.78125,
+   20.354375
+  ],
+  [
+   20.642708,
+   22.643542
+  ],
+  [
+   23.204958,
+   25.631625
+  ],
+  [
+   26.056833,
+   28.03475
+  ],
+  [
+   28.411708,
+   29.825625
+  ],
+  [
+   30.634833,
+   32.437417
+  ],
+  [
+   32.963667,
+   38.945792
+  ],
+  [
+   39.268667,
+   40.6995
+  ],
+  [
+   41.180292,
+   51.137583
+  ],
+  [
+   51.62775,
+   58.344375
+  ],
+  [
+   58.602,
+   66.4695
+  ],
+  [
+   66.847,
+   70.21125
+  ],
+  [
+   70.558125,
+   75.180833
+  ],
+  [
+   75.475875,
+   78.349042
+  ],
+  [
+   78.602292,
+   81.12025
+  ],
+  [
+   81.522167,
+   84.388167
+  ],
+  [
+   84.802917,
+   86.427042
+  ],
+  [
+   86.814792,
+   91.570833
+  ],
+  [
+   91.916667,
+   92.966708
+  ],
+  [
+   93.352875,
+   94.277458
+  ],
+  [
+   94.619583,
+   94.729958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Pintu itu selalu terbuka.",
+   "s": 0.0,
+   "e": 1.487
+  },
+  {
+   "text": "Ia tidak pernah membukanya.",
+   "s": 1.834,
+   "e": 3.067
+  },
+  {
+   "text": "Dedi,",
+   "s": 3.416,
+   "e": 3.808
+  },
+  {
+   "text": "satpam gedung tua Lawang Sewu,",
+   "s": 3.808,
+   "e": 5.834
+  },
+  {
+   "text": "menghitung pintu tiap malam.",
+   "s": 5.834,
+   "e": 7.729
+  },
+  {
+   "text": "Seribu pintu,",
+   "s": 7.981,
+   "e": 8.783
+  },
+  {
+   "text": "katanya orang.",
+   "s": 8.783,
+   "e": 9.643
+  },
+  {
+   "text": "Ia tidak pernah menghitung sampai seribu.",
+   "s": 9.917,
+   "e": 12.309
+  },
+  {
+   "text": "Ia hanya memastikan semuanya terkunci.",
+   "s": 12.309,
+   "e": 14.531
+  },
+  {
+   "text": "Koridornya panjang dan lampunya redup.",
+   "s": 15.179,
+   "e": 17.462
+  },
+  {
+   "text": "Tiap malam,",
+   "s": 17.781,
+   "e": 18.573
+  },
+  {
+   "text": "satu pintu selalu terbuka.",
+   "s": 18.573,
+   "e": 20.354
+  },
+  {
+   "text": "Pintu paling ujung koridor lantai dua.",
+   "s": 20.643,
+   "e": 22.644
+  },
+  {
+   "text": "Padahal sore tadi ia sendiri yang menguncinya.",
+   "s": 23.205,
+   "e": 25.632
+  },
+  {
+   "text": "Gemboknya masih tergantung di daun pintu.",
+   "s": 26.057,
+   "e": 28.035
+  },
+  {
+   "text": "Kuncinya masih di sakunya.",
+   "s": 28.412,
+   "e": 29.826
+  },
+  {
+   "text": "Malam pertama,",
+   "s": 30.635,
+   "e": 31.407
+  },
+  {
+   "text": "Dedi mengira angin.",
+   "s": 31.407,
+   "e": 32.437
+  },
+  {
+   "text": "Malam kedua,",
+   "s": 32.964,
+   "e": 33.782
+  },
+  {
+   "text": "ia mengira lupa.",
+   "s": 33.782,
+   "e": 34.853
+  },
+  {
+   "text": "Malam ketiga,",
+   "s": 34.853,
+   "e": 35.734
+  },
+  {
+   "text": "ia berdiri di depan pintu itu sampai tengah malam,",
+   "s": 35.734,
+   "e": 38.946
+  },
+  {
+   "text": "menatap gemboknya sendiri.",
+   "s": 39.269,
+   "e": 40.7
+  },
+  {
+   "text": "Malam keempat,",
+   "s": 41.18,
+   "e": 42.059
+  },
+  {
+   "text": "pintu itu terbuka lagi.",
+   "s": 42.059,
+   "e": 43.465
+  },
+  {
+   "text": "Dan di baliknya,",
+   "s": 43.465,
+   "e": 44.46
+  },
+  {
+   "text": "untuk pertama kalinya,",
+   "s": 44.46,
+   "e": 45.808
+  },
+  {
+   "text": "ada yang duduk.",
+   "s": 45.808,
+   "e": 46.745
+  },
+  {
+   "text": "Serdadu pucat berseragam tua,",
+   "s": 46.745,
+   "e": 48.502
+  },
+  {
+   "text": "duduk tegak di kursi kayu.",
+   "s": 48.502,
+   "e": 50.083
+  },
+  {
+   "text": "Seragamnya lusuh,",
+   "s": 50.083,
+   "e": 51.138
+  },
+  {
+   "text": "warnanya pudar seperti foto lama.",
+   "s": 51.628,
+   "e": 53.704
+  },
+  {
+   "text": "Dua matanya besar,",
+   "s": 53.704,
+   "e": 54.864
+  },
+  {
+   "text": "menatap Dedi tanpa berkedip.",
+   "s": 54.864,
+   "e": 56.635
+  },
+  {
+   "text": "Serdadu itu tidak bergerak.",
+   "s": 56.635,
+   "e": 58.344
+  },
+  {
+   "text": "Tidak bicara.",
+   "s": 58.602,
+   "e": 59.552
+  },
+  {
+   "text": "Dua lengannya bertumpu di lutut,",
+   "s": 59.552,
+   "e": 61.79
+  },
+  {
+   "text": "diam seperti penjaga yang sudah menunggu lama sekali.",
+   "s": 61.79,
+   "e": 65.452
+  },
+  {
+   "text": "Dedi mengerti,",
+   "s": 65.452,
+   "e": 66.469
+  },
+  {
+   "text": "gedung ini dijaganya sejak zaman pendudukan.",
+   "s": 66.847,
+   "e": 70.211
+  },
+  {
+   "text": "Sudah puluhan tahun.",
+   "s": 70.558,
+   "e": 71.7
+  },
+  {
+   "text": "Tidak ada yang menggantikannya.",
+   "s": 71.7,
+   "e": 73.441
+  },
+  {
+   "text": "Tidak ada yang berterima kasih.",
+   "s": 73.441,
+   "e": 75.181
+  },
+  {
+   "text": "Dan malam itu,",
+   "s": 75.476,
+   "e": 76.455
+  },
+  {
+   "text": "Dedi mengerti satu hal lagi.",
+   "s": 76.455,
+   "e": 78.349
+  },
+  {
+   "text": "Serdadu itu tidak menakut-nakuti siapa pun.",
+   "s": 78.602,
+   "e": 81.12
+  },
+  {
+   "text": "Ia hanya menunggu satu kalimat.",
+   "s": 81.522,
+   "e": 83.516
+  },
+  {
+   "text": "Terima kasih.",
+   "s": 83.516,
+   "e": 84.388
+  },
+  {
+   "text": "Dedi mengucapkan terima kasih.",
+   "s": 84.803,
+   "e": 86.427
+  },
+  {
+   "text": "Pelan,",
+   "s": 86.815,
+   "e": 87.327
+  },
+  {
+   "text": "seperti bicara pada orang yang sudah lama tidak didengar.",
+   "s": 87.327,
+   "e": 91.571
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 91.917,
+   "e": 92.967
+  },
+  {
+   "text": "pintu itu terkunci.",
+   "s": 93.353,
+   "e": 94.277
+  },
+  {
+   "text": "Dari dalam.",
+   "s": 94.62,
+   "e": 94.73
+  }
+ ]
+}
