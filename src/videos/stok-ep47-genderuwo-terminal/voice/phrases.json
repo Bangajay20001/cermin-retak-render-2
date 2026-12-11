@@ -1,0 +1,342 @@
+{
+ "duration": 94.707333,
+ "frames30": 2841,
+ "source": "silence-align (cost 4.21)",
+ "segments": [
+  [
+   0.0,
+   1.98375
+  ],
+  [
+   2.249667,
+   3.469708
+  ],
+  [
+   3.888042,
+   6.015167
+  ],
+  [
+   6.341542,
+   17.412
+  ],
+  [
+   17.85525,
+   19.14175
+  ],
+  [
+   19.5985,
+   26.944167
+  ],
+  [
+   27.244792,
+   29.50425
+  ],
+  [
+   29.809958,
+   33.376875
+  ],
+  [
+   33.642292,
+   39.565667
+  ],
+  [
+   39.853583,
+   44.566
+  ],
+  [
+   44.954375,
+   48.11575
+  ],
+  [
+   48.4825,
+   53.083083
+  ],
+  [
+   53.369292,
+   56.994792
+  ],
+  [
+   57.359167,
+   58.907292
+  ],
+  [
+   59.265167,
+   61.223708
+  ],
+  [
+   61.649,
+   63.239083
+  ],
+  [
+   63.597542,
+   65.296542
+  ],
+  [
+   65.71275,
+   69.027125
+  ],
+  [
+   69.342625,
+   71.504208
+  ],
+  [
+   71.895708,
+   78.518958
+  ],
+  [
+   78.89375,
+   84.433167
+  ],
+  [
+   84.778958,
+   94.707333
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Penumpang itu membayar dengan daun.",
+   "s": 0.0,
+   "e": 1.984
+  },
+  {
+   "text": "Ia duduk paling belakang.",
+   "s": 2.25,
+   "e": 3.47
+  },
+  {
+   "text": "Pak Darso kondektur bus malam terakhir.",
+   "s": 3.888,
+   "e": 6.015
+  },
+  {
+   "text": "Terminal sudah sepi,",
+   "s": 6.342,
+   "e": 7.591
+  },
+  {
+   "text": "tinggal busnya yang diam menunggu penumpang terakhir.",
+   "s": 7.591,
+   "e": 10.805
+  },
+  {
+   "text": "Jam hampir tengah malam.",
+   "s": 10.805,
+   "e": 12.293
+  },
+  {
+   "text": "Lalu dari kegelapan ujung terminal,",
+   "s": 12.293,
+   "e": 14.436
+  },
+  {
+   "text": "sosok besar berbulu berjalan mendekati pintu bus.",
+   "s": 14.436,
+   "e": 17.412
+  },
+  {
+   "text": "Badannya memenuhi pintu.",
+   "s": 17.855,
+   "e": 19.142
+  },
+  {
+   "text": "Dua mata besarnya merah,",
+   "s": 19.599,
+   "e": 21.092
+  },
+  {
+   "text": "menatap ke dalam bus yang kosong.",
+   "s": 21.092,
+   "e": 23.122
+  },
+  {
+   "text": "Sosok itu naik tanpa suara dan duduk di bangku paling belakang.",
+   "s": 23.122,
+   "e": 26.944
+  },
+  {
+   "text": "Dua lengan besarnya diam di atas lutut.",
+   "s": 27.245,
+   "e": 29.504
+  },
+  {
+   "text": "Di meja kecil Pak Darso,",
+   "s": 29.81,
+   "e": 31.121
+  },
+  {
+   "text": "tiba-tiba tergeletak selembar daun kering.",
+   "s": 31.121,
+   "e": 33.377
+  },
+  {
+   "text": "Ia tidak berani menegurnya.",
+   "s": 33.642,
+   "e": 35.37
+  },
+  {
+   "text": "Orang tua bilang,",
+   "s": 35.37,
+   "e": 36.481
+  },
+  {
+   "text": "genderuwo penunggu terminal membayar dengan daun.",
+   "s": 36.481,
+   "e": 39.566
+  },
+  {
+   "text": "Kalau bus tiba tepat waktu sebelum fajar,",
+   "s": 39.854,
+   "e": 42.328
+  },
+  {
+   "text": "daun itu jadi uang asli di pagi hari.",
+   "s": 42.328,
+   "e": 44.566
+  },
+  {
+   "text": "Tapi kalau bus terlambat,",
+   "s": 44.954,
+   "e": 46.396
+  },
+  {
+   "text": "daunnya tidak menjadi apa-apa.",
+   "s": 46.396,
+   "e": 48.116
+  },
+  {
+   "text": "Sepanjang malam,",
+   "s": 48.483,
+   "e": 49.436
+  },
+  {
+   "text": "bus terasa berjalan melewati jalan gelap yang tidak habis-habis.",
+   "s": 49.436,
+   "e": 53.083
+  },
+  {
+   "text": "Dari bangku paling belakang,",
+   "s": 53.369,
+   "e": 54.939
+  },
+  {
+   "text": "dua mata merah itu menatap kegelapan.",
+   "s": 54.939,
+   "e": 56.995
+  },
+  {
+   "text": "Pak Darso tidak berani menoleh.",
+   "s": 57.359,
+   "e": 58.907
+  },
+  {
+   "text": "Menjelang fajar,",
+   "s": 59.265,
+   "e": 60.274
+  },
+  {
+   "text": "ia melihat jam.",
+   "s": 60.274,
+   "e": 61.224
+  },
+  {
+   "text": "Busnya terlambat lima menit.",
+   "s": 61.649,
+   "e": 63.239
+  },
+  {
+   "text": "Tepat saat itu,",
+   "s": 63.598,
+   "e": 64.504
+  },
+  {
+   "text": "bus berhenti.",
+   "s": 64.504,
+   "e": 65.297
+  },
+  {
+   "text": "Sosok besar itu bangkit,",
+   "s": 65.713,
+   "e": 67.192
+  },
+  {
+   "text": "berjalan ke pintu,",
+   "s": 67.192,
+   "e": 68.317
+  },
+  {
+   "text": "lalu turun.",
+   "s": 68.317,
+   "e": 69.027
+  },
+  {
+   "text": "Pak Darso menatap keluar dan membeku.",
+   "s": 69.343,
+   "e": 71.504
+  },
+  {
+   "text": "Papan nama terminalnya sama.",
+   "s": 71.896,
+   "e": 73.552
+  },
+  {
+   "text": "Bangku-bangku kosongnya sama.",
+   "s": 73.552,
+   "e": 75.264
+  },
+  {
+   "text": "Semalaman,",
+   "s": 75.264,
+   "e": 75.892
+  },
+  {
+   "text": "bus itu tidak pernah pergi dari terminal ini.",
+   "s": 75.892,
+   "e": 78.519
+  },
+  {
+   "text": "Di meja kecilnya,",
+   "s": 78.894,
+   "e": 79.954
+  },
+  {
+   "text": "daun kering itu berubah jadi abu,",
+   "s": 79.954,
+   "e": 81.958
+  },
+  {
+   "text": "tepat saat sosok itu hilang di kegelapan.",
+   "s": 81.958,
+   "e": 84.433
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 84.779,
+   "e": 85.903
+  },
+  {
+   "text": "terminal sepi lagi.",
+   "s": 85.903,
+   "e": 87.152
+  },
+  {
+   "text": "Pak Darso mengunci pintu bus.",
+   "s": 87.152,
+   "e": 89.025
+  },
+  {
+   "text": "Tapi di meja kecilnya,",
+   "s": 89.025,
+   "e": 90.461
+  },
+  {
+   "text": "selembar daun kering sudah tergeletak.",
+   "s": 90.461,
+   "e": 92.896
+  },
+  {
+   "text": "Padahal belum ada yang naik.",
+   "s": 92.896,
+   "e": 94.707
+  }
+ ]
+}
