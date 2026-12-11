@@ -1,0 +1,423 @@
+{
+ "duration": 99.493,
+ "frames30": 2985,
+ "source": "silence-align (cost 6.38)",
+ "segments": [
+  [
+   0.0,
+   3.678292
+  ],
+  [
+   4.091958,
+   6.561833
+  ],
+  [
+   7.090292,
+   12.835958
+  ],
+  [
+   13.337625,
+   16.6005
+  ],
+  [
+   17.070125,
+   18.483083
+  ],
+  [
+   18.963208,
+   21.165292
+  ],
+  [
+   21.868958,
+   24.395375
+  ],
+  [
+   24.651208,
+   27.794375
+  ],
+  [
+   28.137542,
+   30.033917
+  ],
+  [
+   30.394125,
+   31.862167
+  ],
+  [
+   32.353542,
+   39.061208
+  ],
+  [
+   39.485292,
+   41.526417
+  ],
+  [
+   41.853542,
+   42.511667
+  ],
+  [
+   42.815583,
+   46.158958
+  ],
+  [
+   46.732625,
+   47.7215
+  ],
+  [
+   47.98425,
+   49.744917
+  ],
+  [
+   50.043792,
+   52.696333
+  ],
+  [
+   53.290792,
+   55.644
+  ],
+  [
+   55.918208,
+   58.876958
+  ],
+  [
+   59.260167,
+   65.505958
+  ],
+  [
+   66.008875,
+   70.450292
+  ],
+  [
+   70.735833,
+   72.427583
+  ],
+  [
+   72.795,
+   74.914125
+  ],
+  [
+   75.284125,
+   77.657875
+  ],
+  [
+   78.111167,
+   85.283667
+  ],
+  [
+   85.679125,
+   99.493
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Semalam,",
+   "s": 0.0,
+   "e": 0.581
+  },
+  {
+   "text": "tanpa permisi,",
+   "s": 0.581,
+   "e": 1.549
+  },
+  {
+   "text": "ia buang air di bawah pohon itu.",
+   "s": 1.549,
+   "e": 3.678
+  },
+  {
+   "text": "Subuh itu,",
+   "s": 4.092,
+   "e": 4.771
+  },
+  {
+   "text": "Pakde berjalan ke tambaknya.",
+   "s": 4.771,
+   "e": 6.562
+  },
+  {
+   "text": "Langit masih biru gelap,",
+   "s": 7.09,
+   "e": 8.541
+  },
+  {
+   "text": "cahaya keemasan baru naik di ujung timur,",
+   "s": 8.541,
+   "e": 10.979
+  },
+  {
+   "text": "dan air tambak berkilau tenang.",
+   "s": 10.979,
+   "e": 12.836
+  },
+  {
+   "text": "Semalam,",
+   "s": 13.338,
+   "e": 13.853
+  },
+  {
+   "text": "di bawah pohon besar itu,",
+   "s": 13.853,
+   "e": 15.341
+  },
+  {
+   "text": "ia berhenti sebentar.",
+   "s": 15.341,
+   "e": 16.601
+  },
+  {
+   "text": "Ia tidak mengucapkan apa-apa.",
+   "s": 17.07,
+   "e": 18.483
+  },
+  {
+   "text": "Ia tidak tahu,",
+   "s": 18.963,
+   "e": 19.75
+  },
+  {
+   "text": "pohon itu ada penunggunya.",
+   "s": 19.75,
+   "e": 21.165
+  },
+  {
+   "text": "Sejak semalam,",
+   "s": 21.869,
+   "e": 22.711
+  },
+  {
+   "text": "ada yang mengikutinya pulang.",
+   "s": 22.711,
+   "e": 24.395
+  },
+  {
+   "text": "Langkah kaki terdengar di belakangnya,",
+   "s": 24.651,
+   "e": 26.628
+  },
+  {
+   "text": "pelan,",
+   "s": 26.628,
+   "e": 26.983
+  },
+  {
+   "text": "di tanah basah.",
+   "s": 26.983,
+   "e": 27.794
+  },
+  {
+   "text": "Tapi setiap kali Pakde menoleh,",
+   "s": 28.138,
+   "e": 30.034
+  },
+  {
+   "text": "jalan di belakangnya kosong.",
+   "s": 30.394,
+   "e": 31.862
+  },
+  {
+   "text": "Di tambak,",
+   "s": 32.354,
+   "e": 33.043
+  },
+  {
+   "text": "Pakde berhenti.",
+   "s": 33.043,
+   "e": 34.046
+  },
+  {
+   "text": "Air di petaknya surut.",
+   "s": 34.046,
+   "e": 35.488
+  },
+  {
+   "text": "Padahal semalam,",
+   "s": 35.488,
+   "e": 36.554
+  },
+  {
+   "text": "air itu masih penuh sampai ke pematang.",
+   "s": 36.554,
+   "e": 39.061
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 39.485,
+   "e": 40.566
+  },
+  {
+   "text": "air surut lagi.",
+   "s": 40.566,
+   "e": 41.526
+  },
+  {
+   "text": "Lebih rendah.",
+   "s": 41.854,
+   "e": 42.512
+  },
+  {
+   "text": "Ikan-ikan berenang gelisah di air yang tinggal setinggi lutut.",
+   "s": 42.816,
+   "e": 46.159
+  },
+  {
+   "text": "Lalu Pakde sadar.",
+   "s": 46.733,
+   "e": 47.721
+  },
+  {
+   "text": "Bukan airnya yang pergi sendiri.",
+   "s": 47.984,
+   "e": 49.745
+  },
+  {
+   "text": "Ada yang mengambilnya,",
+   "s": 50.044,
+   "e": 51.4
+  },
+  {
+   "text": "sedikit demi sedikit.",
+   "s": 51.4,
+   "e": 52.696
+  },
+  {
+   "text": "Malam ketiga,",
+   "s": 53.291,
+   "e": 54.057
+  },
+  {
+   "text": "Pakde tidak langsung pulang.",
+   "s": 54.057,
+   "e": 55.644
+  },
+  {
+   "text": "Ia duduk di tepi tambak,",
+   "s": 55.918,
+   "e": 57.398
+  },
+  {
+   "text": "menatap pohon besar itu.",
+   "s": 57.398,
+   "e": 58.877
+  },
+  {
+   "text": "Di bawah rantingnya,",
+   "s": 59.26,
+   "e": 60.585
+  },
+  {
+   "text": "berdiri sosok tinggi dan pucat.",
+   "s": 60.585,
+   "e": 62.604
+  },
+  {
+   "text": "Dua matanya besar,",
+   "s": 62.604,
+   "e": 63.803
+  },
+  {
+   "text": "menatapnya tanpa berkedip.",
+   "s": 63.803,
+   "e": 65.506
+  },
+  {
+   "text": "Sosok itu tidak bergerak.",
+   "s": 66.009,
+   "e": 67.549
+  },
+  {
+   "text": "Tidak marah.",
+   "s": 67.549,
+   "e": 68.318
+  },
+  {
+   "text": "Ia hanya berdiri di sana,",
+   "s": 68.318,
+   "e": 69.858
+  },
+  {
+   "text": "menunggu.",
+   "s": 69.858,
+   "e": 70.45
+  },
+  {
+   "text": "Dan Pakde akhirnya mengerti.",
+   "s": 70.736,
+   "e": 72.428
+  },
+  {
+   "text": "Penunggu pohon itu tidak minta apa-apa,",
+   "s": 72.795,
+   "e": 74.914
+  },
+  {
+   "text": "hanya satu kata yang semalam tidak diucapkan.",
+   "s": 75.284,
+   "e": 77.658
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 78.111,
+   "e": 78.941
+  },
+  {
+   "text": "Pakde kembali ke pohon itu.",
+   "s": 78.941,
+   "e": 80.601
+  },
+  {
+   "text": "Ia berdiri di bawah rantingnya,",
+   "s": 80.601,
+   "e": 82.498
+  },
+  {
+   "text": "menunduk dalam-dalam,",
+   "s": 82.498,
+   "e": 83.802
+  },
+  {
+   "text": "dan mengucapkan permisi.",
+   "s": 83.802,
+   "e": 85.284
+  },
+  {
+   "text": "Hening.",
+   "s": 85.679,
+   "e": 86.218
+  },
+  {
+   "text": "Lalu,",
+   "s": 86.218,
+   "e": 86.623
+  },
+  {
+   "text": "dari balik pohon,",
+   "s": 86.623,
+   "e": 87.835
+  },
+  {
+   "text": "sosok tinggi itu perlahan mengangguk.",
+   "s": 87.835,
+   "e": 90.396
+  },
+  {
+   "text": "Dan air tambak mulai naik kembali.",
+   "s": 90.396,
+   "e": 92.755
+  },
+  {
+   "text": "Tapi setiap subuh setelah itu,",
+   "s": 92.755,
+   "e": 94.843
+  },
+  {
+   "text": "di bawah pohon besar itu,",
+   "s": 94.843,
+   "e": 96.595
+  },
+  {
+   "text": "masih ada sepasang mata yang mengawasinya.",
+   "s": 96.595,
+   "e": 99.493
+  }
+ ]
+}
