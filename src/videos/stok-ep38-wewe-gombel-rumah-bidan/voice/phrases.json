@@ -1,0 +1,328 @@
+{
+ "duration": 94.050083,
+ "frames30": 2822,
+ "source": "silence-align (cost 5.04)",
+ "segments": [
+  [
+   0.0,
+   1.888875
+  ],
+  [
+   2.178708,
+   4.117208
+  ],
+  [
+   4.808708,
+   8.422417
+  ],
+  [
+   8.807542,
+   11.959708
+  ],
+  [
+   12.282125,
+   14.016
+  ],
+  [
+   14.721375,
+   18.022167
+  ],
+  [
+   18.523375,
+   24.246292
+  ],
+  [
+   24.895917,
+   26.419958
+  ],
+  [
+   26.881958,
+   30.286458
+  ],
+  [
+   30.9045,
+   32.819667
+  ],
+  [
+   33.145583,
+   35.169958
+  ],
+  [
+   35.734958,
+   37.754792
+  ],
+  [
+   38.369417,
+   40.897
+  ],
+  [
+   41.29125,
+   43.18625
+  ],
+  [
+   43.791417,
+   45.411333
+  ],
+  [
+   45.860917,
+   48.542958
+  ],
+  [
+   49.00225,
+   51.144625
+  ],
+  [
+   51.541958,
+   53.313583
+  ],
+  [
+   53.987542,
+   55.576167
+  ],
+  [
+   55.933625,
+   58.85275
+  ],
+  [
+   59.249958,
+   61.150458
+  ],
+  [
+   61.651042,
+   64.154542
+  ],
+  [
+   64.713375,
+   65.575583
+  ],
+  [
+   65.957,
+   68.436708
+  ],
+  [
+   69.069292,
+   71.72925
+  ],
+  [
+   72.385792,
+   75.892875
+  ],
+  [
+   76.226375,
+   78.798167
+  ],
+  [
+   79.24325,
+   81.393083
+  ],
+  [
+   81.788042,
+   87.178333
+  ],
+  [
+   87.817042,
+   91.267042
+  ],
+  [
+   91.649167,
+   94.050083
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia memanggil nama bayi itu.",
+   "s": 0.0,
+   "e": 1.889
+  },
+  {
+   "text": "Bayi itu baru lahir tiga jam lalu.",
+   "s": 2.179,
+   "e": 4.117
+  },
+  {
+   "text": "Malam itu Bu Bidan baru pulang menolong persalinan di ujung kampung.",
+   "s": 4.809,
+   "e": 8.422
+  },
+  {
+   "text": "Jam sudah lewat tengah malam,",
+   "s": 8.808,
+   "e": 10.496
+  },
+  {
+   "text": "dan teras rumahnya gelap,",
+   "s": 10.496,
+   "e": 11.96
+  },
+  {
+   "text": "hanya diterangi lampu di atas pintu.",
+   "s": 12.282,
+   "e": 14.016
+  },
+  {
+   "text": "Di ujung teras,",
+   "s": 14.721,
+   "e": 15.56
+  },
+  {
+   "text": "seorang perempuan tua berdiri membelakanginya.",
+   "s": 15.56,
+   "e": 18.022
+  },
+  {
+   "text": "Rambutnya panjang terurai,",
+   "s": 18.523,
+   "e": 20.116
+  },
+  {
+   "text": "dan kedua tangannya menggendong bundel kain sambil mengayunnya pelan.",
+   "s": 20.116,
+   "e": 24.246
+  },
+  {
+   "text": "Bu Bidan berhenti di anak tangga.",
+   "s": 24.896,
+   "e": 26.42
+  },
+  {
+   "text": "Ia mengira perempuan itu keluarga pasien yang menunggu sejak sore.",
+   "s": 26.882,
+   "e": 30.286
+  },
+  {
+   "text": "Lalu perempuan itu memanggil nama Laras,",
+   "s": 30.904,
+   "e": 32.82
+  },
+  {
+   "text": "nama bayi perempuan yang baru lahir tadi.",
+   "s": 33.146,
+   "e": 35.17
+  },
+  {
+   "text": "Suaranya persis suara Bu Bidan sendiri.",
+   "s": 35.735,
+   "e": 37.755
+  },
+  {
+   "text": "Padahal nama itu baru dipilih ibunya malam itu.",
+   "s": 38.369,
+   "e": 40.897
+  },
+  {
+   "text": "Belum ada orang kampung lain yang tahu.",
+   "s": 41.291,
+   "e": 43.186
+  },
+  {
+   "text": "Perempuan tua itu menoleh pelan.",
+   "s": 43.791,
+   "e": 45.411
+  },
+  {
+   "text": "Wajahnya keriput,",
+   "s": 45.861,
+   "e": 46.984
+  },
+  {
+   "text": "matanya besar dan basah,",
+   "s": 46.984,
+   "e": 48.543
+  },
+  {
+   "text": "tapi bundel di gendongannya diam saja,",
+   "s": 49.002,
+   "e": 51.145
+  },
+  {
+   "text": "tanpa tangisan bayi sama sekali.",
+   "s": 51.542,
+   "e": 53.314
+  },
+  {
+   "text": "Ia mengayun bundel itu lagi,",
+   "s": 53.988,
+   "e": 55.576
+  },
+  {
+   "text": "lalu memanggil nama Laras sekali lagi,",
+   "s": 55.934,
+   "e": 58.123
+  },
+  {
+   "text": "lebih pelan,",
+   "s": 58.123,
+   "e": 58.853
+  },
+  {
+   "text": "seperti menidurkan anaknya sendiri.",
+   "s": 59.25,
+   "e": 61.15
+  },
+  {
+   "text": "Bu Bidan mundur sampai punggungnya menyentuh pintu.",
+   "s": 61.651,
+   "e": 64.155
+  },
+  {
+   "text": "Saat ia berkedip,",
+   "s": 64.713,
+   "e": 65.576
+  },
+  {
+   "text": "perempuan tua itu sudah tidak ada di ujung teras.",
+   "s": 65.957,
+   "e": 68.437
+  },
+  {
+   "text": "Baru pagi harinya ia tahu cerita lama rumah itu.",
+   "s": 69.069,
+   "e": 71.729
+  },
+  {
+   "text": "Tiga puluh tahun lalu,",
+   "s": 72.386,
+   "e": 73.627
+  },
+  {
+   "text": "seorang ibu muda melahirkan di rumah ini,",
+   "s": 73.627,
+   "e": 75.893
+  },
+  {
+   "text": "dan bayinya meninggal sebelum sempat digendong.",
+   "s": 76.226,
+   "e": 78.798
+  },
+  {
+   "text": "Ibunya pun meninggal tak lama kemudian.",
+   "s": 79.243,
+   "e": 81.393
+  },
+  {
+   "text": "Yang tertinggal hanya kain pembungkus bayi itu,",
+   "s": 81.788,
+   "e": 84.35
+  },
+  {
+   "text": "dan bundel itulah yang digendong perempuan tua tadi.",
+   "s": 84.35,
+   "e": 87.178
+  },
+  {
+   "text": "Pagi itu,",
+   "s": 87.817,
+   "e": 88.365
+  },
+  {
+   "text": "kain tersebut sudah ada di atas meja teras Bu Bidan,",
+   "s": 88.365,
+   "e": 91.267
+  },
+  {
+   "text": "dilipat rapi seperti baru dicuci.",
+   "s": 91.649,
+   "e": 94.05
+  }
+ ]
+}
