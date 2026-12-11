@@ -1,0 +1,335 @@
+{
+ "duration": 94.764375,
+ "frames30": 2843,
+ "source": "silence-align (cost 3.14)",
+ "segments": [
+  [
+   0.0,
+   10.883542
+  ],
+  [
+   11.251333,
+   16.714042
+  ],
+  [
+   17.046042,
+   21.504417
+  ],
+  [
+   21.930167,
+   36.181125
+  ],
+  [
+   36.521417,
+   51.003292
+  ],
+  [
+   51.46575,
+   57.538333
+  ],
+  [
+   57.884625,
+   61.332
+  ],
+  [
+   61.623792,
+   65.262875
+  ],
+  [
+   65.591542,
+   70.49575
+  ],
+  [
+   70.8695,
+   71.648583
+  ],
+  [
+   71.958875,
+   73.440208
+  ],
+  [
+   73.841875,
+   87.19575
+  ],
+  [
+   87.544542,
+   92.400583
+  ],
+  [
+   92.794708,
+   94.764375
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "ATM itu mengeluarkan uang sendiri.",
+   "s": 0.0,
+   "e": 2.177
+  },
+  {
+   "text": "Tiap malam,",
+   "s": 2.177,
+   "e": 2.923
+  },
+  {
+   "text": "satu lembar.",
+   "s": 2.923,
+   "e": 3.732
+  },
+  {
+   "text": "Agus satpam bank yang ronda di bilik ATM pinggir jalan.",
+   "s": 3.732,
+   "e": 7.214
+  },
+  {
+   "text": "Lampunya putih terang,",
+   "s": 7.214,
+   "e": 8.645
+  },
+  {
+   "text": "jalannya sepi setelah tengah malam.",
+   "s": 8.645,
+   "e": 10.884
+  },
+  {
+   "text": "Malam pertama,",
+   "s": 11.251,
+   "e": 12.172
+  },
+  {
+   "text": "mesin itu berbunyi sendiri.",
+   "s": 12.172,
+   "e": 13.891
+  },
+  {
+   "text": "Dari slotnya keluar selembar lima puluh ribu.",
+   "s": 13.891,
+   "e": 16.714
+  },
+  {
+   "text": "Tidak ada orang.",
+   "s": 17.046,
+   "e": 18.057
+  },
+  {
+   "text": "Tidak ada kartu di slot kartu.",
+   "s": 18.057,
+   "e": 19.899
+  },
+  {
+   "text": "Agus menunggu sampai pagi.",
+   "s": 19.899,
+   "e": 21.504
+  },
+  {
+   "text": "Uang itu tidak diambil siapa pun.",
+   "s": 21.93,
+   "e": 24.084
+  },
+  {
+   "text": "Malam kedua,",
+   "s": 24.084,
+   "e": 24.907
+  },
+  {
+   "text": "jam yang sama,",
+   "s": 24.907,
+   "e": 25.857
+  },
+  {
+   "text": "selembar lima puluh ribu keluar lagi,",
+   "s": 25.857,
+   "e": 28.264
+  },
+  {
+   "text": "persis seperti sebelumnya.",
+   "s": 28.264,
+   "e": 29.974
+  },
+  {
+   "text": "Tiap malam satu lembar.",
+   "s": 29.974,
+   "e": 31.494
+  },
+  {
+   "text": "Selalu lewat tengah malam,",
+   "s": 31.494,
+   "e": 33.204
+  },
+  {
+   "text": "tanpa orang,",
+   "s": 33.204,
+   "e": 34.028
+  },
+  {
+   "text": "tanpa kartu,",
+   "s": 34.028,
+   "e": 34.851
+  },
+  {
+   "text": "tanpa suara langkah.",
+   "s": 34.851,
+   "e": 36.181
+  },
+  {
+   "text": "Malam ketiga,",
+   "s": 36.521,
+   "e": 37.464
+  },
+  {
+   "text": "Agus berdiri di seberang jalan.",
+   "s": 37.464,
+   "e": 39.62
+  },
+  {
+   "text": "Lampu bilik menyala terang.",
+   "s": 39.62,
+   "e": 41.506
+  },
+  {
+   "text": "Mesinnya diam.",
+   "s": 41.506,
+   "e": 42.516
+  },
+  {
+   "text": "Jalanan kosong.",
+   "s": 42.516,
+   "e": 43.594
+  },
+  {
+   "text": "Lalu mesin itu berbunyi.",
+   "s": 43.594,
+   "e": 45.278
+  },
+  {
+   "text": "Di depan mesin,",
+   "s": 45.278,
+   "e": 46.356
+  },
+  {
+   "text": "anak kecil botak jongkok membelakangi Agus,",
+   "s": 46.356,
+   "e": 49.319
+  },
+  {
+   "text": "diam saja menatap layar.",
+   "s": 49.319,
+   "e": 51.003
+  },
+  {
+   "text": "Agus menyeberang pelan-pelan.",
+   "s": 51.466,
+   "e": 53.306
+  },
+  {
+   "text": "Anak itu menoleh.",
+   "s": 53.306,
+   "e": 54.41
+  },
+  {
+   "text": "Matanya besar sekali,",
+   "s": 54.41,
+   "e": 55.759
+  },
+  {
+   "text": "menatap Agus tanpa berkedip.",
+   "s": 55.759,
+   "e": 57.538
+  },
+  {
+   "text": "Di lantai bilik tergeletak kartu ATM yang sudah usang.",
+   "s": 57.885,
+   "e": 61.332
+  },
+  {
+   "text": "Di slot mesin,",
+   "s": 61.624,
+   "e": 62.565
+  },
+  {
+   "text": "selembar lima puluh ribu baru saja keluar.",
+   "s": 62.565,
+   "e": 65.263
+  },
+  {
+   "text": "Agus mundur.",
+   "s": 65.592,
+   "e": 66.351
+  },
+  {
+   "text": "Anak itu tetap jongkok menatapnya,",
+   "s": 66.351,
+   "e": 68.394
+  },
+  {
+   "text": "sampai lampu bilik berkedip sekali.",
+   "s": 68.394,
+   "e": 70.496
+  },
+  {
+   "text": "Lalu ia hilang.",
+   "s": 70.87,
+   "e": 71.649
+  },
+  {
+   "text": "Kartunya tetap di lantai.",
+   "s": 71.959,
+   "e": 73.44
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 73.842,
+   "e": 74.699
+  },
+  {
+   "text": "nama di kartu itu terbaca.",
+   "s": 74.699,
+   "e": 76.353
+  },
+  {
+   "text": "Kartu itu milik anak yang meninggal tahun lalu,",
+   "s": 76.353,
+   "e": 79.294
+  },
+  {
+   "text": "sebelum sempat mengambil tabungannya.",
+   "s": 79.294,
+   "e": 81.621
+  },
+  {
+   "text": "Sejak itu,",
+   "s": 81.621,
+   "e": 82.295
+  },
+  {
+   "text": "tiap malam tabungannya keluar selembar,",
+   "s": 82.295,
+   "e": 84.745
+  },
+  {
+   "text": "untuk siapa pun yang menjaga bilik itu.",
+   "s": 84.745,
+   "e": 87.196
+  },
+  {
+   "text": "Pagi ini,",
+   "s": 87.545,
+   "e": 88.192
+  },
+  {
+   "text": "saldo Agus bertambah lima puluh ribu.",
+   "s": 88.192,
+   "e": 90.652
+  },
+  {
+   "text": "Dan di layar ATM tertulis:",
+   "s": 90.652,
+   "e": 92.401
+  },
+  {
+   "text": "TERIMA KASIH SUDAH MENJAGA.",
+   "s": 92.795,
+   "e": 94.764
+  }
+ ]
+}
