@@ -1,0 +1,408 @@
+{
+ "duration": 96.728667,
+ "frames30": 2902,
+ "source": "silence-align (cost 4.80)",
+ "segments": [
+  [
+   0.0,
+   2.239458
+  ],
+  [
+   2.629125,
+   3.619167
+  ],
+  [
+   3.978708,
+   7.05875
+  ],
+  [
+   7.59575,
+   10.720917
+  ],
+  [
+   11.352792,
+   16.931458
+  ],
+  [
+   17.557875,
+   19.890458
+  ],
+  [
+   20.413875,
+   23.36125
+  ],
+  [
+   23.836375,
+   25.79225
+  ],
+  [
+   26.132,
+   27.861667
+  ],
+  [
+   28.343833,
+   28.966458
+  ],
+  [
+   29.464917,
+   30.531167
+  ],
+  [
+   30.826292,
+   32.287917
+  ],
+  [
+   33.00075,
+   34.701083
+  ],
+  [
+   35.109333,
+   37.439292
+  ],
+  [
+   37.815583,
+   42.125833
+  ],
+  [
+   42.518167,
+   43.834083
+  ],
+  [
+   44.123625,
+   45.398
+  ],
+  [
+   45.843833,
+   47.174625
+  ],
+  [
+   47.651042,
+   50.061917
+  ],
+  [
+   50.7055,
+   54.30775
+  ],
+  [
+   54.765667,
+   56.015083
+  ],
+  [
+   56.447792,
+   58.945542
+  ],
+  [
+   59.370083,
+   61.873208
+  ],
+  [
+   62.383542,
+   64.51775
+  ],
+  [
+   64.799167,
+   66.591417
+  ],
+  [
+   66.994625,
+   71.343292
+  ],
+  [
+   71.955625,
+   75.190375
+  ],
+  [
+   75.672375,
+   77.542583
+  ],
+  [
+   77.921792,
+   79.268875
+  ],
+  [
+   79.748958,
+   82.258708
+  ],
+  [
+   82.512792,
+   85.013333
+  ],
+  [
+   85.372708,
+   87.471042
+  ],
+  [
+   87.970333,
+   90.694625
+  ],
+  [
+   91.10075,
+   92.495583
+  ],
+  [
+   92.961833,
+   94.552
+  ],
+  [
+   94.895958,
+   96.728667
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia tidur dengan kaki menghadap pintu.",
+   "s": 0.0,
+   "e": 2.239
+  },
+  {
+   "text": "Penumpangnya sudah naik.",
+   "s": 2.629,
+   "e": 3.619
+  },
+  {
+   "text": "Pak Darso tukang becak terakhir yang ngetem di alun-alun.",
+   "s": 3.979,
+   "e": 7.059
+  },
+  {
+   "text": "Jalanan sepi,",
+   "s": 7.596,
+   "e": 8.35
+  },
+  {
+   "text": "warung-warung tutup,",
+   "s": 8.35,
+   "e": 9.482
+  },
+  {
+   "text": "tidak ada orang lewat.",
+   "s": 9.482,
+   "e": 10.721
+  },
+  {
+   "text": "Ia merebahkan badan di jok becaknya,",
+   "s": 11.353,
+   "e": 13.481
+  },
+  {
+   "text": "meluruskan kedua kaki ke arah pintu gerbang,",
+   "s": 13.481,
+   "e": 16.069
+  },
+  {
+   "text": "lalu tertidur.",
+   "s": 16.069,
+   "e": 16.931
+  },
+  {
+   "text": "Ia terbangun oleh suara pelan dari belakang.",
+   "s": 17.558,
+   "e": 19.89
+  },
+  {
+   "text": "Di jok penumpang sudah duduk sosok pucat bersarung.",
+   "s": 20.414,
+   "e": 23.361
+  },
+  {
+   "text": "Dua mata besarnya menatap lurus.",
+   "s": 23.836,
+   "e": 25.792
+  },
+  {
+   "text": "Dua lengannya diam di pangkuannya.",
+   "s": 26.132,
+   "e": 27.862
+  },
+  {
+   "text": "Ia berkata,",
+   "s": 28.344,
+   "e": 28.966
+  },
+  {
+   "text": "\"Antar saya pulang,",
+   "s": 29.465,
+   "e": 30.309
+  },
+  {
+   "text": "Pak.",
+   "s": 30.309,
+   "e": 30.531
+  },
+  {
+   "text": "Ke jalan lama di ujung kota.\"",
+   "s": 30.826,
+   "e": 32.288
+  },
+  {
+   "text": "Pak Darso tidak berani bertanya.",
+   "s": 33.001,
+   "e": 34.701
+  },
+  {
+   "text": "Perjalanan malam itu terasa sangat panjang.",
+   "s": 35.109,
+   "e": 37.439
+  },
+  {
+   "text": "Jalanan kosong,",
+   "s": 37.816,
+   "e": 38.678
+  },
+  {
+   "text": "lampu-lampu redup,",
+   "s": 38.678,
+   "e": 39.701
+  },
+  {
+   "text": "dan penumpang di belakangnya tidak bergerak.",
+   "s": 39.701,
+   "e": 42.126
+  },
+  {
+   "text": "Sarungnya tetap rapi.",
+   "s": 42.518,
+   "e": 43.834
+  },
+  {
+   "text": "Napasnya tidak terdengar.",
+   "s": 44.124,
+   "e": 45.398
+  },
+  {
+   "text": "Hanya sekali ia berkata,",
+   "s": 45.844,
+   "e": 47.175
+  },
+  {
+   "text": "\"Dulu saya juga ngetem di alun-alun itu.\"",
+   "s": 47.651,
+   "e": 50.062
+  },
+  {
+   "text": "Di ujung jalan lama,",
+   "s": 50.706,
+   "e": 51.926
+  },
+  {
+   "text": "sosok itu menunjuk rumah tua yang gelap.",
+   "s": 51.926,
+   "e": 54.308
+  },
+  {
+   "text": "\"Di sini saja,\"",
+   "s": 54.766,
+   "e": 55.526
+  },
+  {
+   "text": "katanya.",
+   "s": 55.526,
+   "e": 56.015
+  },
+  {
+   "text": "\"Saya meninggal di jalan ini bertahun-tahun lalu.",
+   "s": 56.448,
+   "e": 58.946
+  },
+  {
+   "text": "Saya hanya ingin diantar pulang sekali saja.\"",
+   "s": 59.37,
+   "e": 61.873
+  },
+  {
+   "text": "Pak Darso gemetar.",
+   "s": 62.384,
+   "e": 63.479
+  },
+  {
+   "text": "Tangannya dingin.",
+   "s": 63.479,
+   "e": 64.518
+  },
+  {
+   "text": "Ia teringat pantangan orang tua:",
+   "s": 64.799,
+   "e": 66.591
+  },
+  {
+   "text": "jangan tidur dengan kaki menghadap pintu,",
+   "s": 66.995,
+   "e": 69.398
+  },
+  {
+   "text": "karena yang lewat bisa ikut naik.",
+   "s": 69.398,
+   "e": 71.343
+  },
+  {
+   "text": "Cepat-cepat ia memutar kedua kakinya menjauhi pintu gerbang.",
+   "s": 71.956,
+   "e": 75.19
+  },
+  {
+   "text": "Seketika,",
+   "s": 75.672,
+   "e": 76.178
+  },
+  {
+   "text": "jok di belakangnya kosong.",
+   "s": 76.178,
+   "e": 77.543
+  },
+  {
+   "text": "Sosok pucat itu hilang.",
+   "s": 77.922,
+   "e": 79.269
+  },
+  {
+   "text": "Pagi itu,",
+   "s": 79.749,
+   "e": 80.333
+  },
+  {
+   "text": "Pak Darso terbangun di becaknya.",
+   "s": 80.333,
+   "e": 82.259
+  },
+  {
+   "text": "Jok belakang terisi penuh uang receh lama.",
+   "s": 82.513,
+   "e": 85.013
+  },
+  {
+   "text": "Di atasnya,",
+   "s": 85.373,
+   "e": 86.113
+  },
+  {
+   "text": "sarung terlipat rapi.",
+   "s": 86.113,
+   "e": 87.471
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 87.97,
+   "e": 88.951
+  },
+  {
+   "text": "ia kembali ngetem di alun-alun.",
+   "s": 88.951,
+   "e": 90.695
+  },
+  {
+   "text": "Sarung itu sudah tidak ada.",
+   "s": 91.101,
+   "e": 92.496
+  },
+  {
+   "text": "Tapi jok belakangnya basah,",
+   "s": 92.962,
+   "e": 94.552
+  },
+  {
+   "text": "seperti baru saja diduduki.",
+   "s": 94.896,
+   "e": 96.729
+  }
+ ]
+}
