@@ -14,6 +14,7 @@ import { LawangSewuSeribuPintu, LAWANG_SEWU_SERIBU_PINTU_FRAMES } from "./videos
 import { WeweGombelAlunAlun, WEWE_GOMBEL_ALUN_ALUN_FRAMES } from "./videos/stok-ep26-wewe-gombel-alun-alun/WeweGombelAlunAlun";
 
 import { JanganKencingDiPohonBesar, JANGAN_KENCING_DI_POHON_BESAR_FRAMES } from "./videos/stok-ep30-jangan-kencing-di-pohon-besar/JanganKencingDiPohonBesar";
+import { JanganTidurMenghadapCermin, JANGAN_TIDUR_MENGHADAP_CERMIN_FRAMES } from "./videos/stok-ep33-jangan-tidur-menghadap-cermin/JanganTidurMenghadapCermin";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -32,5 +33,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LawangSewuSeribuPintu" component={LawangSewuSeribuPintu} durationInFrames={LAWANG_SEWU_SERIBU_PINTU_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="WeweGombelAlunAlun" component={WeweGombelAlunAlun} durationInFrames={WEWE_GOMBEL_ALUN_ALUN_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="JanganKencingDiPohonBesar" component={JanganKencingDiPohonBesar} durationInFrames={JANGAN_KENCING_DI_POHON_BESAR_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="JanganTidurMenghadapCermin" component={JanganTidurMenghadapCermin} durationInFrames={JANGAN_TIDUR_MENGHADAP_CERMIN_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

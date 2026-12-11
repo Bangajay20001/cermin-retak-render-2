@@ -1,0 +1,326 @@
+{
+ "duration": 94.8715,
+ "frames30": 2846,
+ "source": "silence-align (cost 5.23)",
+ "segments": [
+  [
+   0.0,
+   1.774375
+  ],
+  [
+   2.269333,
+   4.545
+  ],
+  [
+   4.992917,
+   7.651875
+  ],
+  [
+   8.031542,
+   14.068
+  ],
+  [
+   14.72075,
+   17.943958
+  ],
+  [
+   18.416625,
+   20.1805
+  ],
+  [
+   20.590458,
+   24.209375
+  ],
+  [
+   24.866125,
+   27.953
+  ],
+  [
+   28.296333,
+   30.5295
+  ],
+  [
+   30.91725,
+   35.006375
+  ],
+  [
+   35.453667,
+   38.962833
+  ],
+  [
+   39.482458,
+   40.868417
+  ],
+  [
+   41.135167,
+   44.0495
+  ],
+  [
+   44.522542,
+   47.905208
+  ],
+  [
+   48.162833,
+   50.650458
+  ],
+  [
+   51.194083,
+   53.12075
+  ],
+  [
+   53.456292,
+   58.289458
+  ],
+  [
+   58.616125,
+   61.264583
+  ],
+  [
+   61.746917,
+   66.155333
+  ],
+  [
+   66.430458,
+   68.492667
+  ],
+  [
+   68.95975,
+   70.480542
+  ],
+  [
+   70.772125,
+   72.031292
+  ],
+  [
+   72.290625,
+   74.662167
+  ],
+  [
+   75.098417,
+   76.866792
+  ],
+  [
+   77.278,
+   82.781542
+  ],
+  [
+   83.448042,
+   85.829292
+  ],
+  [
+   86.10375,
+   88.676625
+  ],
+  [
+   89.212833,
+   94.8715
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Tempat tidurnya menghadap cermin.",
+   "s": 0.0,
+   "e": 1.774
+  },
+  {
+   "text": "Di cermin,",
+   "s": 2.269,
+   "e": 2.965
+  },
+  {
+   "text": "kursi roda itu bergerak.",
+   "s": 2.965,
+   "e": 4.545
+  },
+  {
+   "text": "Lina perawat jaga malam di rumah sakit itu.",
+   "s": 4.993,
+   "e": 7.652
+  },
+  {
+   "text": "Ruang jaganya kecil,",
+   "s": 8.032,
+   "e": 9.239
+  },
+  {
+   "text": "di ujung koridor,",
+   "s": 9.239,
+   "e": 10.274
+  },
+  {
+   "text": "dengan satu tempat tidur dan cermin besar di dinding seberangnya.",
+   "s": 10.274,
+   "e": 14.068
+  },
+  {
+   "text": "Orang tua dulu berpesan,",
+   "s": 14.721,
+   "e": 16.16
+  },
+  {
+   "text": "jangan tidur menghadap cermin.",
+   "s": 16.16,
+   "e": 17.944
+  },
+  {
+   "text": "Lina selalu tertawa mendengarnya.",
+   "s": 18.417,
+   "e": 20.18
+  },
+  {
+   "text": "Malam itu,",
+   "s": 20.59,
+   "e": 21.222
+  },
+  {
+   "text": "ia terlalu lelah untuk memindahkan tempat tidurnya.",
+   "s": 21.222,
+   "e": 24.209
+  },
+  {
+   "text": "Koridor sudah sepi.",
+   "s": 24.866,
+   "e": 26.18
+  },
+  {
+   "text": "Lampu putih menyala pucat,",
+   "s": 26.18,
+   "e": 27.953
+  },
+  {
+   "text": "hujan turun pelan di luar jendela kecil,",
+   "s": 28.296,
+   "e": 30.529
+  },
+  {
+   "text": "dan satu kursi roda kosong terparkir diam di dekat pintu ruang jaga.",
+   "s": 30.917,
+   "e": 35.006
+  },
+  {
+   "text": "Lina berbaring menghadap cermin,",
+   "s": 35.454,
+   "e": 37.559
+  },
+  {
+   "text": "lalu memejamkan mata.",
+   "s": 37.559,
+   "e": 38.963
+  },
+  {
+   "text": "Saat ia membuka mata lagi,",
+   "s": 39.482,
+   "e": 40.868
+  },
+  {
+   "text": "kursi roda di dalam cermin sudah berpindah lebih dekat.",
+   "s": 41.135,
+   "e": 44.05
+  },
+  {
+   "text": "Di belakang kursi roda itu berdiri perempuan bergaun putih,",
+   "s": 44.523,
+   "e": 47.905
+  },
+  {
+   "text": "rambutnya panjang menutupi sebagian wajah.",
+   "s": 48.163,
+   "e": 50.65
+  },
+  {
+   "text": "Lina duduk dan menoleh ke koridor.",
+   "s": 51.194,
+   "e": 53.121
+  },
+  {
+   "text": "Kursi roda aslinya masih diam di tempat semula,",
+   "s": 53.456,
+   "e": 56.32
+  },
+  {
+   "text": "dan tidak ada siapa pun di sana.",
+   "s": 56.32,
+   "e": 58.289
+  },
+  {
+   "text": "Ia berbaring lagi dan memejamkan mata.",
+   "s": 58.616,
+   "e": 61.265
+  },
+  {
+   "text": "Ketika dibuka,",
+   "s": 61.747,
+   "e": 62.544
+  },
+  {
+   "text": "kursi roda di cermin sudah berada tepat di samping tempat tidurnya.",
+   "s": 62.544,
+   "e": 66.155
+  },
+  {
+   "text": "Perempuan itu mengangkat wajah.",
+   "s": 66.43,
+   "e": 68.493
+  },
+  {
+   "text": "Wajahnya wajah Lina sendiri,",
+   "s": 68.96,
+   "e": 70.481
+  },
+  {
+   "text": "sepuluh tahun lebih tua,",
+   "s": 70.772,
+   "e": 72.031
+  },
+  {
+   "text": "masih jaga malam di koridor yang sama.",
+   "s": 72.291,
+   "e": 74.662
+  },
+  {
+   "text": "Ia tidak datang untuk menakuti.",
+   "s": 75.098,
+   "e": 76.867
+  },
+  {
+   "text": "Ia hanya ingin Lina memindahkan tempat tidurnya,",
+   "s": 77.278,
+   "e": 79.975
+  },
+  {
+   "text": "sebelum koridor itu menahannya sepuluh tahun lagi.",
+   "s": 79.975,
+   "e": 82.782
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 83.448,
+   "e": 84.143
+  },
+  {
+   "text": "tempat tidur Lina sudah dipindah.",
+   "s": 84.143,
+   "e": 85.829
+  },
+  {
+   "text": "Dan cermin besar itu kini menghadap dinding.",
+   "s": 86.104,
+   "e": 88.677
+  },
+  {
+   "text": "Tapi kursi roda kosong di koridor,",
+   "s": 89.213,
+   "e": 91.438
+  },
+  {
+   "text": "sejak pagi itu,",
+   "s": 91.438,
+   "e": 92.455
+  },
+  {
+   "text": "selalu menghadap pintu ruang jaganya.",
+   "s": 92.455,
+   "e": 94.871
+  }
+ ]
+}
