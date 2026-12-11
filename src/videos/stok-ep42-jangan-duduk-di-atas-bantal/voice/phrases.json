@@ -1,0 +1,319 @@
+{
+ "duration": 93.335792,
+ "frames30": 2800,
+ "source": "silence-align (cost 4.24)",
+ "segments": [
+  [
+   0.0,
+   1.486542
+  ],
+  [
+   1.890875,
+   3.744
+  ],
+  [
+   4.341792,
+   9.518417
+  ],
+  [
+   9.925542,
+   14.545542
+  ],
+  [
+   14.964708,
+   21.434917
+  ],
+  [
+   21.844208,
+   28.795292
+  ],
+  [
+   29.123583,
+   33.851167
+  ],
+  [
+   34.342625,
+   36.831958
+  ],
+  [
+   37.140875,
+   41.590833
+  ],
+  [
+   41.916875,
+   45.3985
+  ],
+  [
+   45.692458,
+   52.475333
+  ],
+  [
+   52.801792,
+   54.1585
+  ],
+  [
+   54.421083,
+   56.483375
+  ],
+  [
+   56.820292,
+   58.664917
+  ],
+  [
+   59.071167,
+   65.763875
+  ],
+  [
+   66.118625,
+   69.762625
+  ],
+  [
+   70.089375,
+   77.324375
+  ],
+  [
+   77.706417,
+   81.401083
+  ],
+  [
+   81.776375,
+   88.625833
+  ],
+  [
+   88.918625,
+   93.335792
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia tidur di atas bantal.",
+   "s": 0.0,
+   "e": 1.487
+  },
+  {
+   "text": "Malam ini,",
+   "s": 1.891,
+   "e": 2.57
+  },
+  {
+   "text": "bantal itu terisi.",
+   "s": 2.57,
+   "e": 3.744
+  },
+  {
+   "text": "Bu Sari,",
+   "s": 4.342,
+   "e": 4.91
+  },
+  {
+   "text": "guru honorer di sekolah itu,",
+   "s": 4.91,
+   "e": 6.741
+  },
+  {
+   "text": "lembur memeriksa ulangan sampai kelas sepi.",
+   "s": 6.741,
+   "e": 9.518
+  },
+  {
+   "text": "Hujan rintik mengetuk jendela,",
+   "s": 9.926,
+   "e": 11.572
+  },
+  {
+   "text": "dan lampu kuning di atas papan tulis menyala sendirian.",
+   "s": 11.572,
+   "e": 14.546
+  },
+  {
+   "text": "Di meja guru,",
+   "s": 14.965,
+   "e": 15.836
+  },
+  {
+   "text": "lembar jawaban bertumpuk diam.",
+   "s": 15.836,
+   "e": 17.764
+  },
+  {
+   "text": "Pulpen tergeletak di sampingnya,",
+   "s": 17.764,
+   "e": 19.817
+  },
+  {
+   "text": "tidak disentuh siapa pun.",
+   "s": 19.817,
+   "e": 21.435
+  },
+  {
+   "text": "Karena lelah,",
+   "s": 21.844,
+   "e": 22.669
+  },
+  {
+   "text": "ia mengambil bantal kecil dari bangku paling belakang,",
+   "s": 22.669,
+   "e": 25.909
+  },
+  {
+   "text": "meletakkannya di meja,",
+   "s": 25.909,
+   "e": 27.264
+  },
+  {
+   "text": "lalu tertidur di atasnya.",
+   "s": 27.264,
+   "e": 28.795
+  },
+  {
+   "text": "Padahal orang tua dulu selalu berpesan,",
+   "s": 29.124,
+   "e": 31.487
+  },
+  {
+   "text": "jangan duduk atau tidur di atas bantal.",
+   "s": 31.487,
+   "e": 33.851
+  },
+  {
+   "text": "Malam larut ketika Bu Sari terbangun.",
+   "s": 34.343,
+   "e": 36.832
+  },
+  {
+   "text": "Punggungnya pegal,",
+   "s": 37.141,
+   "e": 38.268
+  },
+  {
+   "text": "seolah ditindih sesuatu yang berat.",
+   "s": 38.268,
+   "e": 40.404
+  },
+  {
+   "text": "Ia menoleh ke meja.",
+   "s": 40.404,
+   "e": 41.591
+  },
+  {
+   "text": "Di atas bantal itu,",
+   "s": 41.917,
+   "e": 43.005
+  },
+  {
+   "text": "seorang anak kecil duduk diam menghadapnya.",
+   "s": 43.005,
+   "e": 45.398
+  },
+  {
+   "text": "Kedua kakinya terlihat menggantung,",
+   "s": 45.692,
+   "e": 47.779
+  },
+  {
+   "text": "kedua lengannya terlipat di pangkuan,",
+   "s": 47.779,
+   "e": 49.982
+  },
+  {
+   "text": "dan dua matanya yang besar tidak berkedip.",
+   "s": 49.982,
+   "e": 52.475
+  },
+  {
+   "text": "Anak itu tidak bersuara.",
+   "s": 52.802,
+   "e": 54.158
+  },
+  {
+   "text": "Ia hanya menatap bantal di bawahnya,",
+   "s": 54.421,
+   "e": 56.483
+  },
+  {
+   "text": "lalu menatap bangku paling belakang.",
+   "s": 56.82,
+   "e": 58.665
+  },
+  {
+   "text": "Bu Sari baru ingat,",
+   "s": 59.071,
+   "e": 60.196
+  },
+  {
+   "text": "bantal itu bukan miliknya.",
+   "s": 60.196,
+   "e": 61.715
+  },
+  {
+   "text": "Bantal itu tertinggal di bangku paling belakang sejak kelas itu kosong.",
+   "s": 61.715,
+   "e": 65.764
+  },
+  {
+   "text": "Anak itu pemiliknya,",
+   "s": 66.119,
+   "e": 67.416
+  },
+  {
+   "text": "dan ia hanya ingin bantalnya kembali.",
+   "s": 67.416,
+   "e": 69.763
+  },
+  {
+   "text": "Setiap malam Bu Sari menahannya,",
+   "s": 70.089,
+   "e": 71.912
+  },
+  {
+   "text": "punggungnya makin pegal,",
+   "s": 71.912,
+   "e": 73.293
+  },
+  {
+   "text": "sampai akhirnya bantal itu diletakkan kembali di bangku paling belakang.",
+   "s": 73.293,
+   "e": 77.324
+  },
+  {
+   "text": "Sejak itu,",
+   "s": 77.706,
+   "e": 78.341
+  },
+  {
+   "text": "anak kecil itu tidak pernah duduk di meja guru lagi.",
+   "s": 78.341,
+   "e": 81.401
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 81.776,
+   "e": 82.633
+  },
+  {
+   "text": "bantal itu sudah di bangku paling belakang.",
+   "s": 82.633,
+   "e": 85.323
+  },
+  {
+   "text": "Tetapi di meja Bu Sari,",
+   "s": 85.323,
+   "e": 86.791
+  },
+  {
+   "text": "ada satu lembar jawaban baru.",
+   "s": 86.791,
+   "e": 88.626
+  },
+  {
+   "text": "Lembar itu tidak ada semalam,",
+   "s": 88.919,
+   "e": 90.839
+  },
+  {
+   "text": "dan namanya bukan nama murid mana pun.",
+   "s": 90.839,
+   "e": 93.336
+  }
+ ]
+}
