@@ -1,0 +1,316 @@
+{
+ "duration": 99.243,
+ "frames30": 2977,
+ "source": "silence-align (cost 4.10)",
+ "segments": [
+  [
+   0.0,
+   1.665208
+  ],
+  [
+   1.949083,
+   15.702667
+  ],
+  [
+   15.960583,
+   18.1815
+  ],
+  [
+   18.731125,
+   21.155042
+  ],
+  [
+   21.468917,
+   23.77275
+  ],
+  [
+   24.163875,
+   25.886167
+  ],
+  [
+   26.24225,
+   28.735042
+  ],
+  [
+   29.048,
+   36.386125
+  ],
+  [
+   36.850875,
+   40.011
+  ],
+  [
+   40.465,
+   51.295042
+  ],
+  [
+   51.605833,
+   63.278458
+  ],
+  [
+   63.749208,
+   67.74875
+  ],
+  [
+   68.023167,
+   73.132917
+  ],
+  [
+   73.4445,
+   79.037792
+  ],
+  [
+   79.290167,
+   87.890042
+  ],
+  [
+   88.1575,
+   90.834583
+  ],
+  [
+   91.24875,
+   97.42575
+  ],
+  [
+   97.833583,
+   99.243
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Rumah itu kosong lima tahun.",
+   "s": 0.0,
+   "e": 1.665
+  },
+  {
+   "text": "Terasnya terisi satu.",
+   "s": 1.949,
+   "e": 3.318
+  },
+  {
+   "text": "Dedi baru seminggu jadi satpam di perumahan itu.",
+   "s": 3.318,
+   "e": 6.368
+  },
+  {
+   "text": "Setiap malam,",
+   "s": 6.368,
+   "e": 7.239
+  },
+  {
+   "text": "ia berkeliling kompleks sendirian,",
+   "s": 7.239,
+   "e": 9.417
+  },
+  {
+   "text": "melewati rumah-rumah yang lampunya padam.",
+   "s": 9.417,
+   "e": 12.031
+  },
+  {
+   "text": "Hanya satu rumah di ujung jalan yang tidak pernah menyala.",
+   "s": 12.031,
+   "e": 15.703
+  },
+  {
+   "text": "Rumah itu sudah kosong sejak dibangun.",
+   "s": 15.961,
+   "e": 18.181
+  },
+  {
+   "text": "Satpam lama hanya berpesan satu hal.",
+   "s": 18.731,
+   "e": 21.155
+  },
+  {
+   "text": "Kalau melewati rumah ujung,",
+   "s": 21.469,
+   "e": 22.902
+  },
+  {
+   "text": "jangan berhenti.",
+   "s": 22.902,
+   "e": 23.773
+  },
+  {
+   "text": "Jangan menatap terasnya lama-lama.",
+   "s": 24.164,
+   "e": 25.886
+  },
+  {
+   "text": "Malam itu,",
+   "s": 26.242,
+   "e": 26.911
+  },
+  {
+   "text": "jalanan kompleks sepi sekali.",
+   "s": 26.911,
+   "e": 28.735
+  },
+  {
+   "text": "Lampu jalan menyala redup,",
+   "s": 29.048,
+   "e": 30.659
+  },
+  {
+   "text": "membentuk lingkaran cahaya di depan rumah kosong.",
+   "s": 30.659,
+   "e": 33.642
+  },
+  {
+   "text": "Saat Dedi lewat,",
+   "s": 33.642,
+   "e": 34.656
+  },
+  {
+   "text": "langkahnya berhenti sendiri.",
+   "s": 34.656,
+   "e": 36.386
+  },
+  {
+   "text": "Di bangku teras,",
+   "s": 36.851,
+   "e": 37.846
+  },
+  {
+   "text": "ada yang duduk diam menghadap jalan.",
+   "s": 37.846,
+   "e": 40.011
+  },
+  {
+   "text": "Pocong itu menatapnya dengan dua mata besar yang gelap.",
+   "s": 40.465,
+   "e": 43.971
+  },
+  {
+   "text": "Kedua lengannya terlipat rapi di pangkuan.",
+   "s": 43.971,
+   "e": 46.663
+  },
+  {
+   "text": "Ia tidak bergerak,",
+   "s": 46.663,
+   "e": 47.852
+  },
+  {
+   "text": "tidak bersuara,",
+   "s": 47.852,
+   "e": 48.854
+  },
+  {
+   "text": "seperti lama menunggu seseorang lewat.",
+   "s": 48.854,
+   "e": 51.295
+  },
+  {
+   "text": "Dedi ingin berlari,",
+   "s": 51.606,
+   "e": 52.889
+  },
+  {
+   "text": "tetapi kakinya berat.",
+   "s": 52.889,
+   "e": 54.3
+  },
+  {
+   "text": "Pocong itu tetap menatapnya,",
+   "s": 54.3,
+   "e": 56.159
+  },
+  {
+   "text": "seolah menunggu sesuatu yang belum ia lakukan.",
+   "s": 56.159,
+   "e": 59.174
+  },
+  {
+   "text": "Dengan suara gemetar,",
+   "s": 59.174,
+   "e": 60.585
+  },
+  {
+   "text": "Dedi mengucapkan salam ke arah teras itu.",
+   "s": 60.585,
+   "e": 63.278
+  },
+  {
+   "text": "Perlahan,",
+   "s": 63.749,
+   "e": 64.355
+  },
+  {
+   "text": "kepala pocong itu menunduk,",
+   "s": 64.355,
+   "e": 66.052
+  },
+  {
+   "text": "seperti membalas sapaannya.",
+   "s": 66.052,
+   "e": 67.749
+  },
+  {
+   "text": "Dedi mundur selangkah,",
+   "s": 68.023,
+   "e": 69.39
+  },
+  {
+   "text": "lalu berbalik dan berjalan cepat meninggalkan rumah ujung itu.",
+   "s": 69.39,
+   "e": 73.133
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 73.445,
+   "e": 74.235
+  },
+  {
+   "text": "warga bercerita rumah itu milik seorang lelaki yang meninggal sebelum sempat pindah.",
+   "s": 74.235,
+   "e": 79.038
+  },
+  {
+   "text": "Sejak itu,",
+   "s": 79.29,
+   "e": 79.966
+  },
+  {
+   "text": "tidak ada yang pernah menempati rumah tersebut.",
+   "s": 79.966,
+   "e": 82.914
+  },
+  {
+   "text": "Konon,",
+   "s": 82.914,
+   "e": 83.344
+  },
+  {
+   "text": "pemiliknya hanya menunggu orang mengucapkan salam saat melewati rumahnya.",
+   "s": 83.344,
+   "e": 87.89
+  },
+  {
+   "text": "Dedi kembali memeriksa teras itu di siang hari.",
+   "s": 88.157,
+   "e": 90.835
+  },
+  {
+   "text": "Bangku teras kosong.",
+   "s": 91.249,
+   "e": 92.6
+  },
+  {
+   "text": "Tetapi di depan pintu,",
+   "s": 92.6,
+   "e": 94.08
+  },
+  {
+   "text": "ada sepasang sandal tersusun rapi menghadap keluar.",
+   "s": 94.08,
+   "e": 97.426
+  },
+  {
+   "text": "Sandal itu sandal Dedi.",
+   "s": 97.834,
+   "e": 99.243
+  }
+ ]
+}
