@@ -7,7 +7,7 @@ import { WORDS, CHUNKS, CUES } from "./words";
 // Visual saja; audio premix voice/voice.mp3 di-mux farm. Kamera DIAM per shot,
 // benda dunia (perahu/pohon/tangki lab/bangunan) ter-anchor diam, axolotl
 // berenang melewatinya searah hadap, bayangan kontak di dasar.
-export const FILM_FRAMES = 2589;
+export const FILM_FRAMES = 2785;
 const hsh = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 const PINK = "#ffb7c9", PINKD = "#f28bab", GILL = "#ff5d8f", CREAM = "#ffe3ec";
@@ -412,6 +412,7 @@ const shots: ShotDef[] = [
       <Underwater f={f} id="a1" />
       <AxoFront x={540} y={760} s={1.12} f={f} mood="happy" brain />
       <Sparkles f={f} cx={540} cy={620} r={380} />
+      <Label x={540} y={252} text="Xochimilco, Meksiko" scale={pop(f, 10)} fs={70} fill="#fff7e8" />
       <Bubbles f={f} /><Plants f={f} base={1830} front tone="#157a4e" /><Vig id="a1" />
     </g>
   )),
@@ -421,6 +422,8 @@ const shots: ShotDef[] = [
     return (
       <g>
         <Canal f={f} id="a2" />
+        <Human x={172} y={778} s={0.5} shirt="#e87a2d" pants="#3a6ea8" hat="straw" mood="smug" blink={blinkAt(f, 21)} look={[10, 8]} armR={118} elbowR={-18} armL={-30} />
+        <Label x={560} y={330} text="cuma hewan kecil?" scale={pop(f, 40)} fs={58} fill="#ffffff" />
         <ellipse cx={x} cy={1648} rx={270} ry={30} fill="#000" opacity={0.2} />
         <AxoSide x={x} y={1330} s={0.86} f={f} blink={blinkAt(f, 2)} />
         <Bubbles f={f} y0={1030} /><Vig id="a2" />
@@ -623,6 +626,7 @@ const shots: ShotDef[] = [
         <path d="M-70,-40 q40,-30 74,-6 q-16,36 -52,34 q-34,-2 -22,-28 Z M28,26 q44,-16 66,14 q-20,34 -58,26 q-30,-10 -8,-40 Z M-58,48 q30,-8 40,18 q-22,24 -46,8 q-12,-16 6,-26 Z" fill="#3fae62" />
         <ellipse cx={0} cy={0} rx={104} ry={38} fill="none" stroke="#bff0ff" strokeWidth={6} opacity={0.8} />
       </g>
+      <Label x={540} y={208} text="laboratorium berjalan" scale={pop(f, 66)} fs={58} fill="#e6ffd9" />
       <Bubbles f={f} n={16} y0={800} y1={1300} /><Vig id="a15" />
     </g>
   )),
@@ -691,13 +695,41 @@ const shots: ShotDef[] = [
       </g>
     );
   }),
+  // 19 penutup debat (amandemen ricks clips)
+  shot(18, (f) => (
+    <g>
+      <Underwater f={f} id="a19" />
+      <AxoFront x={540} y={920} s={0.98} f={f} mood="happy" />
+      <Label x={272} y={400} text="TIM MENIRU" scale={pop(f, 36)} fs={56} fill="#e6ffd9" />
+      <Label x={808} y={400} text="TIM ALAM" scale={pop(f, 86)} fs={56} fill="#e3f4ff" />
+      <g transform={`translate(540 620) scale(${pop(f, 130)})`}>
+        <circle r={62} fill="#ffd94d" stroke="#fff" strokeWidth={14} />
+        <circle r={62} fill="#ffd94d" stroke={INK} strokeWidth={7} />
+        <text x={0} y={34} textAnchor="middle" fontFamily="Arial, Helvetica, sans-serif" fontWeight={900} fontSize={88} fill="#3a2a18">?</text>
+      </g>
+      <Bubbles f={f} /><Plants f={f} base={1830} front tone="#157a4e" /><Vig id="a19" />
+    </g>
+  )),
 ];
+// Cut lebih sering (±2-3 dtk, amandemen): shot panjang dibelah dua, paruh kedua
+// framing lebih dekat (kamera tetap DIAM per sub-shot, kontinuitas animasi utuh).
+const cutShots: ShotDef[] = shots.flatMap((s) => {
+  const dur = s.to - s.from;
+  if (dur <= 115) return [s];
+  const half = Math.floor(dur / 2);
+  return [
+    { from: s.from, to: s.from + half, render: s.render },
+    { from: s.from + half, to: s.to, render: (f: number, p: number) => (
+      <g transform="translate(-65 -115) scale(1.12)">{s.render(f + half, p)}</g>
+    ) },
+  ];
+});
 
 export const Film: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ backgroundColor: "#0f7fa8" }}>
-      <Shots f={f} shots={shots} />
+      <Shots f={f} shots={cutShots} />
       <Captions f={f} words={WORDS} chunks={CHUNKS} />
     </AbsoluteFill>
   );
