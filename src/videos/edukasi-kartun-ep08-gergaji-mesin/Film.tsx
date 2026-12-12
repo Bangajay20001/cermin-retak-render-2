@@ -6,7 +6,7 @@ import { WORDS, CHUNKS, CUES } from "./words";
 // Ep08 edukasi kartun: "Gergaji Mesin untuk Melahirkan".
 // TANPA adegan operasi/persalinan grafis: alat di meja, buku, diagram abstrak.
 // Kamera DIAM per shot, benda dunia ter-anchor, prop memakai transform tangan.
-export const FILM_FRAMES = 2599;
+export const FILM_FRAMES = 2778;
 const G = 1560;
 const hsh = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
@@ -295,7 +295,7 @@ const Cradle: React.FC<{ x: number; y: number; s?: number; f: number }> = ({ x, 
 );
 const shot = (i: number, render: (f: number, p: number) => React.ReactNode): ShotDef => ({
   from: i === 0 ? 0 : CUES[i] - 6,
-  to: i === 16 ? FILM_FRAMES : CUES[i + 1] - 6,
+  to: i === 17 ? FILM_FRAMES : CUES[i + 1] - 6,
   render,
 });
 const bob = (f: number, a = 5) => Math.sin(f / 16) * a;
@@ -306,6 +306,7 @@ const shots: ShotDef[] = [
     const x = 440, y = G + 90, s = 1.12, b = bob(f, 4);
     const aL = -58 + Math.sin(f / 20) * 4, aR = 58 - Math.sin(f / 20) * 4;
     return (<g><Study f={f} warm />
+      <g transform={`translate(540 300) scale(${pop(f, 6)})`}><Sign x={0} y={0} text="Edinburgh, 1780-an" s={0.78} /></g>
       <Cradle x={905} y={1020} s={0.68} f={f} />
       <Doctor x={x} y={y} s={s} mood="surprised" blink={blinkAt(f, 1)} look={[0, 8]} bob={b}
         armL={aL} armR={aR} elbowL={-18} elbowR={18} />
@@ -341,7 +342,7 @@ const shots: ShotDef[] = [
   shot(3, (f) => {
     const x = 330, y = G + 90, s = 1.08, b = bob(f, 4);
     return (<g><Study f={f} />
-      <Diagram x={770} y={820} s={1.02} label="MACET" />
+      {f < 95 ? <Diagram x={770} y={820} s={1.02} label="MACET" /> : <Diagram x={730} y={800} s={1.2} label="MACET" />}
       <Doctor x={x} y={y} s={s} mood="worried" blink={blinkAt(f, 4)} look={[12, -4]} bob={b} sweat={0.9}
         armL={-24} elbowL={-96} armR={88} elbowR={-16} />
       <HandDot p={hand(x, y, s, 1, 88, -16, b)} s={s} />
@@ -349,6 +350,19 @@ const shots: ShotDef[] = [
   }),
   // 5 Aitken & Jeffray merancang: meja blueprint rantai
   shot(4, (f) => {
+    if (f < 72) {
+      // beat "diremehkan": dokter lain menertawakan gergaji lentur seperti mainan
+      const x = 330, y = G + 90, s = 1.06, b = bob(f, 3);
+      const aL = -52, aR = 52;
+      return (<g><Study f={f} warm />
+        <Doctor x={x} y={y} s={s} mood="determined" blink={blinkAt(f, 6)} look={[12, 6]} bob={b}
+          armL={aL} armR={aR} elbowL={-16} elbowR={16} />
+        <FlexSaw a={hand(x, y, s, -1, aL, -16, b)} b={hand(x, y, s, 1, aR, 16, b)} sag={104} shift={f * 2} s={s} />
+        <Doctor x={830} y={G + 80} s={1.02} mood="smug" blink={blinkAt(f, 8)} look={[-12, 8]} coat="#7b4b94" skin="#e8b088"
+          bob={Math.abs(Math.sin(f / 6)) * 12} armL={-118 + Math.sin(f / 5) * 16} elbowL={-30} armR={30} elbowR={-86} />
+        <g transform={`translate(800 430) scale(${pop(f, 22)})`}><Sign x={0} y={0} text="MAINAN?" s={0.9} bg="#f6d8e8" /></g>
+        <Vig /></g>);
+    }
     return (<g><Study f={f} warm />
       <Table x={540} y={1240} w={760} />
       <g transform="translate(540 1130)">
@@ -453,7 +467,7 @@ const shots: ShotDef[] = [
     const hp = hand(x, y, s, 1, aR, eR, b);
     const hub = { x: 612, y: 1110 };
     return (<g><Workshop f={f} />
-      <g transform={`translate(540 300) scale(${pop(f, 8)})`}><Sign x={0} y={0} text="1830" s={1.05} /></g>
+      {f < 96 ? <g transform={`translate(540 300) scale(${pop(f, 8)})`}><Sign x={0} y={0} text="1830" s={1.05} /></g> : <g transform={`translate(540 300) scale(${pop(f, 96)})`}><Sign x={0} y={0} text="OSTEOTOME" s={0.95} /></g>}
       <Table x={780} y={1240} w={560} />
       {/* osteotome: kotak + roda gigi + rantai melingkar ke ikon tulang */}
       <g>
@@ -612,6 +626,17 @@ const shots: ShotDef[] = [
       <g transform={`translate(180 450) scale(${pop(f, 96) * 0.52})`}><Cradle x={0} y={0} s={1} f={f} /></g>
       <Vig /></g>);
   }),
+  // 18 penutup debat komentar
+  shot(17, (f) => (
+    <g><Forest f={f} />
+      <g transform={`translate(540 330) scale(${pop(f, 30)})`}><Sign x={0} y={0} text="DEBAT YUK" s={1.05} /></g>
+      <Doctor x={300} y={G + 90} s={1.06} mood="happy" blink={blinkAt(f, 22)} look={[12, -4]} bob={bob(f)}
+        armL={-24} elbowL={-30} armR={104} elbowR={-36} />
+      <Human x={780} y={G + 90} s={1.06} mood="surprised" blink={blinkAt(f, 24)} look={[-12, -4]}
+        shirt="#c22e2e" pants="#2e4a6b" hat="straw" armL={-104} elbowL={36} armR={24} elbowR={-30} />
+      <Cradle x={540} y={1400} s={0.72} f={f} />
+      <Vig /></g>
+  )),
 ];
 
 export const Film: React.FC = () => {
