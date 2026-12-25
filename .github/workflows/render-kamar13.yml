@@ -1,0 +1,47 @@
+name: Render Kamar 13 master 1080p60
+on:
+  workflow_dispatch:
+jobs:
+  chunks:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: npm i playwright-core@1.49.0 && npx playwright-core install --with-deps chromium || npx playwright install --with-deps chromium
+      - name: Render chunk
+        run: |
+          START=$(( ${{ matrix.chunk }} * 328 ))
+          END=$(( START + 327 )); if [ $END -gt 6554 ]; then END=6554; fi
+          echo "chunk ${{ matrix.chunk }} frames $START-$END"
+          CHROME_PATH=$(find ~/.cache/ms-playwright -name chrome -type f | head -1) node kamar13/render-farm.mjs $START $END frames
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kamar13-chunk-${{ matrix.chunk }}
+          path: frames/
+          retention-days: 3
+  gabung:
+    needs: chunks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: kamar13-chunk-*, path: dl, merge-multiple: true }
+      - name: Encode master
+        run: |
+          ls dl/f*.jpg | wc -l
+          ffmpeg -y -v error -framerate 60 -i dl/f%05d.jpg -i kamar13/mix-final.wav \
+            -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p -r 60 \
+            -c:a aac -b:a 192k -shortest -movflags +faststart \
+            kamar13-master-1080p60.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of default=noprint_wrappers=1 kamar13-master-1080p60.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-kamar13-master
+          path: kamar13-master-1080p60.mp4
+          retention-days: 7
