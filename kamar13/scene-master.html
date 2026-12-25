@@ -558,7 +558,7 @@ function setDip(v){dip.material.opacity=v;
  box(bed,0.85,0.2,0.85,flat(0xf2c9d4),0,1.3,0.75);              // selimut bayi terlipat
  box(bed,0.7,0.14,0.7,flat(0xf8dce4),0,1.46,0.75);
  g.userData.bed=bed;
- const plate=sign(g,'JAKA — Kamar 13','#e8e2cc',1.95,0.42,0.62,-1.55,0,'#8a1410');
+ const plate=sign(g,'JAKA — Kamar 13','#e8e2cc',1.8,0.1,0.58,-1.55,0,'#8a1410');
  g.userData.plate=plate;
  // kursi perawat + lemari + tirai
  box(g,0.95,0.12,0.9,M.wood,-1.35,0.95,-3.1);box(g,0.95,1.25,0.12,M.wood,-1.35,1.6,-3.52);
@@ -592,7 +592,7 @@ function choreograph(shot,p,t){
    if(kind==='corr_jejak')camMove(V(1.9,3.6,8.6),V(1.35,2.9,6.8),V(-0.5,0.7,-2),V(-0.55,0.6,-2.6),p);
    else if(kind==='corr_hujan')camMove(V(0.9,2.8,8.8),V(0.45,2.65,7.4),V(0,2.0,-8),V(0,1.95,-9),p);
    else camMove(V(0.45,2.65,7.4),V(0.1,2.5,5.6),V(-0.2,1.9,-9),V(-0.3,1.85,-10),p);
-   J(-1.15,kind==='corr_masuk'?lerp(1.4,0.4,e):1.4,2.85,
+   J(-0.92,kind==='corr_masuk'?lerp(1.4,0.4,e):1.4,2.85,
      {expr:kind==='corr_jejak'?'kaget':'netral',armL:0.45,armR:-1.25,senter:true,senterOn:true,flip:1,
       walk:kind==='corr_masuk'?t*6.5:0});
  }else if(kind==='board_pudar'||kind==='board_13'||kind==='board_basah'){
@@ -624,7 +624,7 @@ function choreograph(shot,p,t){
    u.emM.emissiveIntensity=1.6*fl;u.emL.intensity=9*fl;
    if(ring)whistleRings(2.85,2.85,-3.4,t,0.1);else hideRings();
    camMove(V(-0.7,2.75,8.6),V(-0.35,2.6,7.2),V(0.5,2.1,-6),V(0.35,2.05,-7),p);
-   J(-1.25,1.1,2.9,{expr:'kaget',armL:0.65,armR:-1.0,senter:true,senterOn:true,
+   J(-1.02,1.1,2.9,{expr:'kaget',armL:0.65,armR:-1.0,senter:true,senterOn:true,
      flip:kind==='bell_bunyi'?1:-1});
    if(kind!=='bell_bunyi'){
      const op=kind==='bell_belakang'?ease(clamp(p*1.8,0,1)):1;
@@ -654,7 +654,7 @@ function choreograph(shot,p,t){
    }
    u.slitM.opacity=0.9;u.slitL.intensity=kind==='lock_jatuh'?5:13;
    camMove(V(0.8,2.6,7.2),V(0.35,2.45,5.9),V(-0.5,2.1,-4),V(-0.55,2.0,-4),p);
-   J(1.25,kind==='lock_jatuh'?lerp(0.5,1.15,e):1.15,2.85,
+   J(1.02,kind==='lock_jatuh'?lerp(0.5,1.15,e):1.15,2.85,
      {expr:'kaget',armL:0.85,armR:-1.05,senter:true,senterOn:true,flip:-1});
  }else if(kind==='room_ayun'||kind==='room_gendong'||kind==='room_menoleh'||
           kind==='room_nama'||kind==='room_bisik'){
@@ -664,7 +664,7 @@ function choreograph(shot,p,t){
    const turn=kind==='room_menoleh'?ease(clamp((p-0.45)/0.35,0,1)):kind==='room_ayun'||kind==='room_gendong'?0:1;
    if(kind==='room_menoleh'&&p>0.45&&p<0.55){
      camera.position.x+=Math.sin(t*70)*0.05;camera.position.y+=Math.cos(t*63)*0.04;setDip(0.55);}
-   if(kind==='room_nama')camMove(V(0.4,2.5,6.2),V(0.45,2.0,4.6),V(0.65,1.1,-2.2),V(0.7,0.8,-1.8),p);
+   if(kind==='room_nama')camMove(V(0.2,2.6,7.4),V(0.3,2.25,5.8),V(0.25,1.25,-2.2),V(0.3,0.95,-1.9),p);
    else if(kind==='room_bisik')camMove(V(0.5,2.8,8.2),V(0.25,2.65,6.9),V(-0.2,2.15,-3.4),V(-0.35,2.1,-3.5),p);
    else camMove(V(0.7,2.85,8.4),V(0.35,2.65,7.0),V(-0.15,2.1,-3.6),V(-0.3,2.05,-3.7),p);
    // perawat duduk mengayun, lalu menoleh (flip + tilt), menunjuk papan nama
@@ -673,7 +673,7 @@ function choreograph(shot,p,t){
      armL:point?1.45:0.95+rock,armR:point?-0.5:-0.95+rock,
      flip:turn>0.5?1:-1,tilt:turn*0.1+rock*0.35,baseY:0.32}),camera.position);
    chars[1].mesh.material.opacity=1;
-   J(kind==='room_bisik'?1.45:1.75,kind==='room_bisik'?lerp(0.6,1.5,e):0.6,2.85,
+   J(kind==='room_bisik'?1.3:1.5,kind==='room_bisik'?lerp(0.6,1.5,e):0.6,2.85,
      {expr:'kaget',armL:0.8,armR:kind==='room_bisik'?-0.4:-1.05,
       senter:true,senterOn:kind!=='room_bisik',flip:-1});
  }else if(kind==='lari'||kind==='gate_tulisan'||kind==='gate_jumpa'){
